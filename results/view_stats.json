@@ -1,0 +1,86 @@
+{
+  "claude-4-opus-thinking": {
+    "raw": {
+      "cells": 569,
+      "formulas": 0,
+      "formulas_blank": 0
+    },
+    "recalc": {
+      "cells": 569,
+      "formulas": 0,
+      "formulas_blank": 0
+    },
+    "raw_lines": 576,
+    "recalc_lines": 576
+  },
+  "claude-fable-5": {
+    "raw": {
+      "cells": 2740,
+      "formulas": 680,
+      "formulas_blank": 680
+    },
+    "recalc": {
+      "cells": 2740,
+      "formulas": 680,
+      "formulas_blank": 0
+    },
+    "raw_lines": 2064,
+    "recalc_lines": 2744
+  },
+  "gemini-3-1-pro": {
+    "raw": {
+      "cells": 339,
+      "formulas": 0,
+      "formulas_blank": 0
+    },
+    "recalc": {
+      "cells": 339,
+      "formulas": 0,
+      "formulas_blank": 0
+    },
+    "raw_lines": 343,
+    "recalc_lines": 343
+  },
+  "glm-5-2": {
+    "raw": {
+      "cells": 2566,
+      "formulas": 816,
+      "formulas_blank": 0
+    },
+    "recalc": {
+      "cells": 2566,
+      "formulas": 816,
+      "formulas_blank": 0
+    },
+    "raw_lines": 2576,
+    "recalc_lines": 2576
+  },
+  "gpt-5-5": {
+    "raw": {
+      "cells": 1500,
+      "formulas": 445,
+      "formulas_blank": 0
+    },
+    "recalc": {
+      "cells": 1500,
+      "formulas": 445,
+      "formulas_blank": 0
+    },
+    "raw_lines": 1504,
+    "recalc_lines": 1504
+  },
+  "o3": {
+    "raw": {
+      "cells": 306,
+      "formulas": 104,
+      "formulas_blank": 104
+    },
+    "recalc": {
+      "cells": 306,
+      "formulas": 104,
+      "formulas_blank": 0
+    },
+    "raw_lines": 208,
+    "recalc_lines": 312
+  }
+}

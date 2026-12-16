@@ -1,0 +1,576 @@
+=== Sheet: Executive Summary ===
+A1: NEW ZEALAND EGG MARKET MODEL
+A2: Halberd Capital Partners - Project Albatross
+A3: Preliminary Commercial Due Diligence
+A5: KEY MARKET METRICS
+A6: Total NZ Layer Flock (M hens)
+B6: 3.75
+C6: Industry expert consensus
+A7: Annual Production FY26 (M dozens)
+B7: 195
+C7: At 52 dozen/hen/year
+A8: Market Value FY26 (NZ)
+B8: 810
+C8: At NZ.15/dozen wholesale
+A9: 5-yr Market CAGR (FY24-29)
+B9: 5.8%
+C9: Volume + price growth
+A11: AURORA POSITION
+A12: Volume Share
+B12: 17-19%
+C12: Based on 610k birds
+A13: FY24 Revenue (NZ)
+B13: 84.6
+C13: Per IM
+A14: FY24 Adj EBITDA (NZ)
+B14: 12.6
+C14: Per IM
+A15: EBITDA Margin
+B15: 14.9%
+C15: Above industry avg
+A16: Production Mix
+B16: 50% colony / 20% barn / 30% FR
+C16: 305k colony birds
+A18: CAGE-BAN ECONOMICS
+A19: Colony Conversion Requirement
+B19: 305,000 birds
+C19: By end-2027
+A20: Capex Required (NZ)
+B20: 13.7-16.8
+C20: At 5-55/bird
+A21: Capex/EBITDA Multiple
+B21: 1.1-1.3x
+C21: Material but manageable
+A30: SOURCES & METHODOLOGY
+A31: • Market size: Industry expert interviews, NZ Egg Producers Federation data
+A32: • Aurora data: Information Memorandum, management projections
+A33: • Pricing: Retail scan data Q1 2026, industry benchmarks
+A34: • Assumptions: Halberd Capital central planning assumptions
+A35: • Model date: Week 1 preliminary CDD
+=== Sheet: Market Sizing ===
+A1: NEW ZEALAND EGG MARKET - HISTORICAL & FORECAST
+A2: Metric
+B2: FY21
+C2: FY22
+D2: FY23
+E2: FY24
+F2: FY25
+G2: FY26
+H2: FY27
+I2: FY28
+A4: VOLUME METRICS
+A5: National Flock (M hens)
+B5: 3.65
+C5: 3.69
+D5: 3.71
+E5: 3.76
+F5: 3.82
+G5: 3.86
+H5: 3.89
+I5: 3.92
+A6: Productivity (doz/hen/yr)
+B6: 50.0
+C6: 51.0
+D6: 51.5
+E6: 52.0
+F6: 52.0
+G6: 52.5
+H6: 52.5
+I6: 53.0
+A7: Total Production (M doz)
+B7: 182.5
+C7: 188.2
+D7: 191.1
+E7: 195.5
+F7: 198.6
+G7: 202.7
+H7: 204.2
+I7: 207.8
+A9: PRICING
+A10: Avg Wholesale (NZ$/doz)
+B10: 3.80
+C10: 3.95
+D10: 4.05
+E10: 4.15
+F10: 4.20
+G10: 4.35
+H10: 4.45
+I10: 4.55
+A12: MARKET VALUE
+A13: Total Value (NZ)
+B13: 694
+C13: 743
+D13: 774
+E13: 811
+F13: 834
+G13: 882
+H13: 909
+I13: 945
+A15: CHANNEL SPLIT (NZ)
+A16: Retail (72.5%)
+B16: 503
+C16: 539
+D16: 561
+E16: 588
+F16: 605
+G16: 639
+H16: 659
+I16: 685
+A17: Foodservice (15%)
+B17: 104
+C17: 112
+D17: 116
+E17: 122
+F17: 125
+G17: 132
+H17: 136
+I17: 142
+A18: Industrial (10%)
+B18: 69
+C18: 74
+D18: 77
+E18: 81
+F18: 83
+G18: 88
+H18: 91
+I18: 95
+A19: Direct (2.5%)
+B19: 17
+C19: 19
+D19: 19
+E19: 20
+F19: 21
+G19: 22
+H19: 23
+I19: 24
+A25: GROWTH DECOMPOSITION
+A26: Component
+B26: FY24-29 CAGR
+C26: Contribution
+A27: Volume Growth
+B27: 2.4%
+C27: 40%
+A28: Price Growth
+B28: 3.3%
+C28: 60%
+A29: Total Market Growth
+B29: 5.8%
+C29: 100%
+=== Sheet: Production Mix ===
+A1: PRODUCTION SYSTEM MIX
+A2: System
+B2: FY21
+C2: FY22
+D2: FY23
+E2: FY24
+F2: FY25
+G2: FY26
+H2: FY27
+I2: FY28
+A4: % OF NATIONAL FLOCK
+A5: Colony Cage
+B5: 25
+C5: 30
+D5: 40
+E5: 38
+F5: 35
+G5: 30
+H5: 10
+I5: 0
+A6: Barn
+B6: 35
+C6: 35
+D6: 35
+E6: 37
+F6: 40
+G6: 45
+H6: 60
+I6: 65
+A7: Free-Range
+B7: 25
+C7: 25
+D7: 25
+E7: 25
+F7: 25
+G7: 25
+H7: 30
+I7: 35
+A8: Conventional
+B8: 15
+C8: 10
+D8: 0
+E8: 0
+F8: 0
+G8: 0
+H8: 0
+I8: 0
+A10: VOLUME BY SYSTEM (M doz)
+A11: Colony Cage
+B11: 45.6
+C11: 56.5
+D11: 76.4
+E11: 74.3
+F11: 69.5
+G11: 60.8
+H11: 20.4
+I11: 0.0
+A12: Barn
+B12: 63.9
+C12: 65.9
+D12: 66.9
+E12: 72.3
+F12: 79.5
+G12: 91.2
+H12: 122.5
+I12: 135.0
+A13: Free-Range
+B13: 45.6
+C13: 47.0
+D13: 47.8
+E13: 48.9
+F13: 49.7
+G13: 50.7
+H13: 61.3
+I13: 72.7
+=== Sheet: Aurora Position ===
+A1: AURORA EGGS - COMPREHENSIVE ANALYSIS
+A3: FINANCIAL FORECAST
+A4: Metric
+B4: FY24A
+C4: FY25E
+D4: FY26E
+E4: FY27E
+F4: FY28E
+G4: FY29E
+A6: Revenue (NZ)
+B6: 84.6
+C6: 90.5
+D6: 96.8
+E6: 103.5
+F6: 110.7
+G6: 118.4
+A7: YoY Growth %
+C7: 7.0%
+D7: 7.0%
+E7: 6.9%
+F7: 7.0%
+G7: 7.0%
+A9: EBITDA (NZ)
+B9: 12.6
+C9: 13.6
+D9: 14.5
+E9: 13.8
+F9: 16.6
+G9: 18.4
+A10: EBITDA Margin %
+B10: 14.9%
+C10: 15.0%
+D10: 15.0%
+E10: 13.3%
+F10: 15.0%
+G10: 15.5%
+A11: EBITDA Growth %
+C11: 7.9%
+D11: 6.6%
+E11: -4.8%
+F11: 20.3%
+G11: 10.8%
+A13: Capex (NZ)
+B13: 2.5
+C13: 3
+D13: 8
+E13: 9
+F13: 3.5
+G13: 3
+A14: Capex % Revenue
+B14: 3.0%
+C14: 3.3%
+D14: 8.3%
+E14: 8.7%
+F14: 3.2%
+G14: 2.5%
+A16: PRODUCTION METRICS
+A17: Volume (M dozens)
+B17: 13.1
+C17: 14
+D17: 15
+E17: 16
+F17: 17.1
+G17: 18.3
+A18: Implied price/dozen
+B18: 6.46
+C18: 6.46
+D18: 6.45
+E18: 6.47
+F18: 6.47
+G18: 6.47
+A20: SYSTEM MIX EVOLUTION
+A21: Colony %
+B21: 50%
+C21: 50%
+D21: 45%
+E21: 20%
+F21: 0%
+G21: 0%
+A22: Barn %
+B22: 20%
+C22: 20%
+D22: 25%
+E22: 50%
+F22: 65%
+G22: 65%
+A23: Free-Range %
+B23: 30%
+C23: 30%
+D23: 30%
+E23: 30%
+F23: 35%
+G23: 35%
+A25: COLONY CONVERSION ANALYSIS
+A26: Parameter
+B26: Value
+C26: Notes
+A27: Current colony birds
+B27: 305,000
+C27: 50% of flock
+A28: Target completion
+B28: End-2027
+C28: Retailer deadline
+A29: Capex per bird
+B29: NZ0
+C29: Base case
+A30: Total capex
+B30: NZ5.3M
+C30: Before contingency
+A31: Contingency (10%)
+B31: NZ.5M
+C31: Standard allowance
+A32: Total with contingency
+B32: NZ6.8M
+A34: Financing assumptions
+A35: Debt funding
+B35: 70%
+C35: NZ1.8M
+A36: Equity/Cash
+B36: 30%
+C36: NZ.0M
+A37: Interest rate
+B37: 7.5%
+C37: NZ corporate
+A38: Annual debt service
+B38: NZ/bin/bash.9M
+C38: Interest only
+=== Sheet: Cage-Ban Scenarios ===
+A1: CAGE-BAN TRANSITION SCENARIOS
+A3: SCENARIO ANALYSIS - COLONY TO BARN CONVERSION
+A5: Scenario
+B5: Base Case
+C5: Accelerated
+D5: Delayed
+E5: Notes
+A7: TIMING
+A8: Conversion Start
+B8: Q2 FY26
+C8: Q4 FY25
+D8: Q4 FY26
+E8: Permit/DOC availability
+A9: Conversion Complete
+B9: Q2 FY28
+C9: Q4 FY27
+D9: Q4 FY28
+E9: Must meet 2027 deadline
+A10: Duration (months)
+B10: 24
+C10: 18
+D10: 24
+A12: CAPEX (NZ)
+A13: Per Bird
+B13: 0
+C13: 5
+D13: 5
+E13: Rush premium vs efficiency
+A14: Total Aurora
+B14: 15.3
+C14: 16.8
+D14: 13.7
+E14: Based on 305k birds
+A15: % of FY26 Revenue
+B15: 15.8%
+C15: 17.4%
+D15: 14.1%
+A17: OPERATIONAL IMPACT
+A18: Production disruption
+B18: 5-8%
+C18: 8-12%
+D18: 3-5%
+E18: Of affected capacity
+A19: Transition flock mortality
+B19: 2-3%
+C19: 3-4%
+D19: 1-2%
+E19: Industry benchmarks
+A21: FINANCIAL IMPACT
+A22: EBITDA impact FY27
+B22: -8%
+C22: -12%
+D22: -5%
+E22: Disruption + financing
+A23: EBITDA recovery FY28
+B23: Full
+C23: Full
+D23: Partial
+A24: Market share risk
+B24: Low
+C24: Medium
+D24: High
+E24: Retailer compliance
+=== Sheet: Sensitivities ===
+A1: KEY SENSITIVITIES & RISK ANALYSIS
+A3: INPUT COST SENSITIVITIES
+A5: Factor
+B5: Base Case
+C5: % of Costs
+D5: Impact of ±10% Change
+E5: EBITDA Impact
+A7: Feed Costs
+B7: NZ80/tonne
+C7: 60-65%
+D7: ±6.0% on costs
+E7: ±6-7% EBITDA
+A8: Labour
+B8: NZ8/hour
+C8: 15-18%
+D8: ±1.5% on costs
+E8: ±1.5-2% EBITDA
+A9: Energy
+B9: 26c/kWh
+C9: 8-10%
+D9: ±0.9% on costs
+E9: ±1% EBITDA
+A10: Packaging
+B10: Index 100
+C10: 5-6%
+D10: ±0.5% on costs
+E10: ±0.5% EBITDA
+A12: DEMAND SENSITIVITIES
+A14: Factor
+B14: Current State
+C14: FY28-30 Risk
+D14: Volume Impact
+E14: Revenue Impact
+A16: Free-Range Premium
+B16: 25-30% over barn
+C16: 15-20% compression
+D16: -2% volume shift
+E16: -5% revenue/mix
+A17: Plant Substitutes
+B17: <1% share
+C17: 1.5-2.5% share
+D17: -2% volume
+E17: -2% revenue
+A18: Cost of Living
+B18: Moderate
+C18: High sensitivity
+D18: -3% premium volume
+E18: -4% revenue
+A19: Export Competition
+B19: Limited
+C19: Growing
+D19: -1% local price
+E19: -1% revenue
+A21: OPERATIONAL RISKS
+A23: Risk
+B23: Probability
+C23: Impact
+D23: Mitigation
+E23: Cost
+A25: HPAI Outbreak
+B25: Medium
+C25: High
+D25: Biosecurity upgrade
+E25: 3-5% opex
+A26: Feed Supply Shock
+B26: Low
+C26: High
+D26: Multiple suppliers
+E26: Included
+A27: Regulatory Change
+B27: Low
+C27: Medium
+D27: Industry engagement
+E27: Minimal
+A28: Key Customer Loss
+B28: Low
+C28: High
+D28: Diversification
+E28: Commercial
+=== Sheet: Assumptions ===
+A1: KEY ASSUMPTIONS & METHODOLOGY
+A3: MARKET SIZING ASSUMPTIONS
+A5: Parameter
+B5: Value/Range
+C5: Source
+D5: Notes
+A7: National Flock Size
+B7: 3.75M hens
+C7: Industry expert
+D7: MPI reports 3.4-3.5M conservatively
+A8: Productivity
+B8: 52 doz/hen/yr
+C8: Industry standard
+D8: Modern systems average
+A9: Market Growth
+B9: 1.5-2% volume CAGR
+C9: Historical + outlook
+D9: Population + consumption
+A10: Price Growth
+B10: 2.5-3% CAGR
+C10: CPI + premium shift
+D10: Weighted average basis
+A12: PRODUCTION MIX ASSUMPTIONS
+A14: Conventional phase-out
+B14: Complete by 2023
+C14: Regulation
+D14: Animal welfare code
+A15: Colony phase-out
+B15: By end-2027
+C15: Retailer pledge
+D15: Major chains commitment
+A16: Barn growth
+B16: 35% to 65% share
+C16: Capacity planning
+D16: Fills colony exit gap
+A17: Free-range stable
+B17: 25-35% band
+C17: Consumer segment
+D17: Premium positioning
+A19: AURORA-SPECIFIC ASSUMPTIONS
+A21: Total flock
+B21: 610,000 birds
+C21: Expert validation
+D21: 17-19% national share
+A22: Colony exposure
+B22: 50% (305k birds)
+C22: Management estimate
+D22: Requiring conversion
+A23: Conversion capex
+B23: NZ5-55/bird
+C23: Industry benchmark
+D23: Like-for-like basis
+A24: Conversion timeline
+B24: 18-24 months
+C24: Operational reality
+D24: Permits + construction
+A26: FINANCIAL ASSUMPTIONS
+A28: NZD/USD FX
+B28: 0.585-0.625
+C28: Halberd central
+D28: For USD reporting
+A29: WACC
+B29: 10.5%
+C29: Halberd NZ rate
+D29: Risk-adjusted
+A30: Terminal growth
+B30: 2.5%
+C30: Long-term CPI
+D30: Conservative

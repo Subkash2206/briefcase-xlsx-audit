@@ -1,0 +1,113 @@
+{
+  "claude-4-opus-thinking": {
+    "tabs": [
+      "Executive Summary",
+      "Market Sizing",
+      "Production Mix",
+      "Aurora Position",
+      "Cage-Ban Scenarios",
+      "Sensitivities",
+      "Assumptions"
+    ],
+    "formulas": 0,
+    "formulas_blank": 0,
+    "a07_error_cells": [],
+    "a07_error_count": 0,
+    "a07_placeholder_tabs": [],
+    "a07_formula_text_cells": [],
+    "a07_mechanical_pass": true
+  },
+  "claude-fable-5": {
+    "tabs": [
+      "Assumptions",
+      "Historical_Sizing",
+      "Forecast_FY26_30",
+      "Transition_Scenarios"
+    ],
+    "formulas": 680,
+    "formulas_blank": 680,
+    "a07_error_cells": [],
+    "a07_error_count": 0,
+    "a07_placeholder_tabs": [],
+    "a07_formula_text_cells": [],
+    "a07_mechanical_pass": true
+  },
+  "gemini-3-1-pro": {
+    "tabs": [
+      "Assumptions",
+      "Historical Sizing",
+      "Forecast",
+      "Transition Scenarios"
+    ],
+    "formulas": 0,
+    "formulas_blank": 0,
+    "a07_error_cells": [],
+    "a07_error_count": 0,
+    "a07_placeholder_tabs": [],
+    "a07_formula_text_cells": [],
+    "a07_mechanical_pass": true
+  },
+  "glm-5-2": {
+    "tabs": [
+      "Cover",
+      "Legend",
+      "Assumptions",
+      "Market_Sizing",
+      "Forecast",
+      "Transition",
+      "Sensitivities",
+      "Aurora",
+      "Profit_Pool",
+      "Open_Questions"
+    ],
+    "formulas": 816,
+    "formulas_blank": 0,
+    "a07_error_cells": [],
+    "a07_error_count": 0,
+    "a07_placeholder_tabs": [],
+    "a07_formula_text_cells": [],
+    "a07_mechanical_pass": true
+  },
+  "gpt-5-5": {
+    "tabs": [
+      "Assumptions",
+      "Historical Sizing",
+      "Forecast",
+      "Transition Scenarios"
+    ],
+    "formulas": 445,
+    "formulas_blank": 0,
+    "a07_error_cells": [],
+    "a07_error_count": 0,
+    "a07_placeholder_tabs": [],
+    "a07_formula_text_cells": [],
+    "a07_mechanical_pass": true
+  },
+  "o3": {
+    "tabs": [
+      "Inputs",
+      "Market Forecast",
+      "Transition Scenarios",
+      "Sensitivities",
+      "Aurora Detail",
+      "Readme"
+    ],
+    "formulas": 104,
+    "formulas_blank": 104,
+    "a07_error_cells": [
+      "Aurora Detail!B3=#VALUE!",
+      "Aurora Detail!C3=#VALUE!",
+      "Aurora Detail!D3=#VALUE!",
+      "Aurora Detail!E3=#VALUE!",
+      "Aurora Detail!F3=#VALUE!",
+      "Aurora Detail!G3=#VALUE!",
+      "Aurora Detail!H3=#VALUE!",
+      "Aurora Detail!I3=#VALUE!",
+      "Aurora Detail!J3=#VALUE!"
+    ],
+    "a07_error_count": 9,
+    "a07_placeholder_tabs": [],
+    "a07_formula_text_cells": [],
+    "a07_mechanical_pass": false
+  }
+}

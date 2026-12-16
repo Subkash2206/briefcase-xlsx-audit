@@ -1,0 +1,343 @@
+=== Sheet: Assumptions ===
+A1: Category
+B1: Assumption
+C1: Value
+D1: Notes
+A2: Macro & Market
+B2: Population FY24 (M)
+C2: 5.22
+D2: NZ Treasury 2024 demographics
+B3: Population Growth (% pa)
+C3: 0.009
+D3: NZ Treasury
+B4: Per-Capita Consumption FY24 (eggs/year)
+C4: 229
+D4: EPFNZ
+B5: Per-Capita Consumption Growth (% pa)
+C5: 0.007
+D5: Dietary-mix shift (0.4-0.5%) + Demographic compounding (0.2-0.3%)
+B6: Wholesale-to-Retail Uplift (%)
+C6: 0.325
+D6: NZCC 2022 grocery study
+B7: National Flock Size FY24 (M birds)
+C7: 3.75
+D7: Midpoint of 3.7-3.8M current estimate
+B8: Eggs per hen per year
+C8: 318.7
+D8: Calculated: (Pop * Per-Capita) / Flock
+B9: Retail Market Size FY24 (NZ$M)
+C9: 455
+D9: FY24 Retail Shell-Egg Market
+A10: Aurora Specifics
+B10: FY24 Revenue (NZ$M)
+C10: 84.6
+D10: Anchor Bay IM
+B11: FY24 Adjusted EBITDA (NZ$M)
+C11: 12.6
+D11: Anchor Bay IM
+B12: FY24 Volume (M dozen)
+C12: 13.1
+D12: Anchor Bay IM
+B13: Flock Size (birds)
+C13: 610000
+D13: Expert Interview Part 2 (Note: Expert quotes Aurora at 17-19% of commercial volume)
+B14: Free-Range Mix (%)
+C14: 0.3
+D14: Expert Interview Part 2
+B15: Colony Mix (%)
+C15: 0.7
+D15: Expert Interview Part 2
+A16: Market Production Mix (FY24)
+B16: Free-Range (%)
+C16: 0.4
+D16: Analyst Extract 2025
+B17: Colony (%)
+C17: 0.4
+D17: Analyst Extract 2025
+B18: Barn (%)
+C18: 0.2
+D18: Analyst Extract 2025
+A19: Free-Range Premium Trajectory
+B19: FY24 (%)
+C19: 0.25
+D19: Historical / Interpolated
+B20: FY25 (%)
+C20: 0.22
+D20: Interpolated
+B21: FY26 (%)
+C21: 0.18
+D21: Expert Trajectory (Part 5)
+B22: FY27 (%)
+C22: 0.14
+D22: Expert Trajectory (Part 5)
+B23: FY28 (%)
+C23: 0.12
+D23: Expert Trajectory (Part 5)
+B24: FY29 (%)
+C24: 0.12
+D24: Expert Trajectory (Part 5)
+B25: FY30 (%)
+C25: 0.12
+D25: Expert Trajectory (Part 5)
+A26: Cost & Supply Sensitivities
+B26: Feed Cost (% of cash cost)
+C26: 0.625
+D26: Midpoint of 60-65%
+B27: ETS Reversibility Risk (NZ$M pa)
+C27: 1
+D27: Midpoint of NZ$0.5-1.5M (2026 election cycle)
+B28: Manure Sales Offset (NZ$M pa)
+C28: 0.375
+D28: Midpoint of NZ$300-450k
+B29: Electricity Tariff Step-Up Year
+C29: 2027
+D29: Tariff renewal risk
+B30: Plant-Based Substitution FY28-30 (%)
+C30: 0.02
+D30: Midpoint of 1.5-2.5%
+B31: Colony-to-Barn Capex (NZ$M)
+C31: 9
+D31: Midpoint of NZ$8-10M
+=== Sheet: Historical Sizing ===
+A1: Metric
+B1: FY22
+C1: FY23
+D1: FY24
+A2: Population (M)
+B2: 5.12729
+C2: 5.17344
+D2: 5.22
+A3: Per-Capita Consumption (eggs/year)
+B3: 225.827
+C3: 227.408
+D3: 229
+A4: Total Eggs Consumed (M)
+B4: 1157.88
+C4: 1176.48
+D4: 1195.38
+A5: Total Dozens Consumed (M)
+B5: 96.4903
+C5: 98.0402
+D5: 99.615
+A6: Retail Market Size (NZ$M)
+B6: 440.727
+C6: 447.807
+D6: 455
+A7: Aurora Volume (M dozen)
+B7: 11.8
+C7: 12.4
+D7: 13.1
+A8: Aurora Revenue (NZ$M)
+B8: 76.5
+C8: 80.1
+D8: 84.6
+A9: Aurora Adjusted EBITDA (NZ$M)
+B9: 8.9
+C9: 9.7
+D9: 12.6
+A10: Aurora Market Share (Volume %)
+B10: 0.122292
+C10: 0.126479
+D10: 0.131506
+=== Sheet: Forecast ===
+A1: Metric
+B1: FY25
+C1: FY26
+D1: FY27
+E1: FY28
+F1: FY29
+G1: FY30
+A2: Population (M)
+B2: 5.26698
+C2: 5.31438
+D2: 5.36221
+E2: 5.41047
+F2: 5.45917
+G2: 5.5083
+A3: Per-Capita Consumption (eggs/year)
+B3: 230.603
+C3: 232.217
+D3: 233.843
+E3: 235.48
+F3: 237.128
+G3: 238.788
+A4: Total Eggs Consumed (M)
+B4: 1214.58
+C4: 1234.09
+D4: 1253.91
+E4: 1274.06
+F4: 1294.52
+G4: 1315.32
+A5: Total Dozens Consumed (M)
+B5: 101.215
+C5: 102.841
+D5: 104.493
+E5: 106.171
+F5: 107.877
+G5: 109.61
+A6: Plant-Based Substitution Sensitivity (%)
+B6: 0
+C6: 0
+D6: 0
+E6: 0.015
+F6: 0.02
+G6: 0.025
+A7: Net Shell-Egg Dozens Consumed (M)
+B7: 101.215
+C7: 102.841
+D7: 104.493
+E7: 104.579
+F7: 105.719
+G7: 106.869
+A8: Aurora Volume Forecast (M dozen)
+B8: 13.886
+C8: 14.7192
+D8: 15.6023
+E8: 16.5384
+F8: 17.5308
+G8: 18.5826
+A9: Aurora Revenue Forecast (NZ$M)
+B9: 90.522
+C9: 96.8585
+D9: 103.639
+E9: 110.893
+F9: 118.656
+G9: 126.962
+A10: Aurora Market Share (Volume %)
+B10: 0.137193
+C10: 0.143125
+D10: 0.149315
+E10: 0.158143
+F10: 0.165824
+G10: 0.173881
+A11: Cost/Supply Sensitivities:
+A12:   ETS Reversibility Risk (NZ$M)
+B12: 0
+C12: 0
+D12: -1
+E12: -1
+F12: -1
+G12: -1
+A13:   Manure Sales Offset (NZ$M)
+B13: 0.375
+C13: 0.375
+D13: 0.375
+E13: 0.375
+F13: 0.375
+G13: 0.375
+A14:   Colony-to-Barn Capex (NZ$M)
+B14: 0
+C14: -4.5
+D14: -4.5
+E14: 0
+F14: 0
+G14: 0
+=== Sheet: Transition Scenarios ===
+A1: Scenario
+B1: Metric
+C1: FY24
+D1: FY25
+E1: FY26
+F1: FY27
+G1: FY28
+H1: FY29
+I1: FY30
+A2: Scenario 1: Base Case (Expert View)
+B2: Colony (%)
+C2: 0.4
+D2: 0.3
+E2: 0.2
+F2: 0.1
+G2: 0
+H2: 0
+I2: 0
+B3: Barn (%)
+C3: 0.2
+D3: 0.3
+E3: 0.4
+F3: 0.5
+G3: 0.6
+H3: 0.6
+I3: 0.6
+B4: Free-Range (%)
+C4: 0.4
+D4: 0.4
+E4: 0.4
+F4: 0.4
+G4: 0.4
+H4: 0.4
+I4: 0.4
+B5: Free-Range Premium (%)
+C5: 0.25
+D5: 0.22
+E5: 0.18
+F5: 0.14
+G5: 0.12
+H5: 0.12
+I5: 0.12
+A6: Scenario 2: High Free-Range Conversion (Broker View)
+B6: Colony (%)
+C6: 0.4
+D6: 0.3
+E6: 0.2
+F6: 0.1
+G6: 0
+H6: 0
+I6: 0
+B7: Barn (%)
+C7: 0.2
+D7: 0.25
+E7: 0.3
+F7: 0.4
+G7: 0.5
+H7: 0.5
+I7: 0.5
+B8: Free-Range (%)
+C8: 0.4
+D8: 0.45
+E8: 0.5
+F8: 0.5
+G8: 0.5
+H8: 0.5
+I8: 0.5
+B9: Free-Range Premium (%)
+C9: 0.3
+D9: 0.3
+E9: 0.3
+F9: 0.3
+G9: 0.3
+H9: 0.3
+I9: 0.3
+A10: Scenario 3: Delayed Conversion (Risk Case)
+B10: Colony (%)
+C10: 0.4
+D10: 0.35
+E10: 0.3
+F10: 0.25
+G10: 0.15
+H10: 0.1
+I10: 0.05
+B11: Barn (%)
+C11: 0.2
+D11: 0.25
+E11: 0.3
+F11: 0.35
+G11: 0.45
+H11: 0.5
+I11: 0.55
+B12: Free-Range (%)
+C12: 0.4
+D12: 0.4
+E12: 0.4
+F12: 0.4
+G12: 0.4
+H12: 0.4
+I12: 0.4
+B13: Free-Range Premium (%)
+C13: 0.25
+D13: 0.25
+E13: 0.25
+F13: 0.22
+G13: 0.2
+H13: 0.18
+I13: 0.16

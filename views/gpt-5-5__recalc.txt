@@ -1,0 +1,1504 @@
+=== Sheet: Assumptions ===
+A1: Project Albatross - NZ Egg Market Model
+A2: Preliminary outside-in model for Aurora Eggs: historical sizing, 5-year forecast, cage-free transition scenarios and cost/supply sensitivities. Currency in NZD unless noted. Blue cells are refreshable assumptions; formulas are calculated on the other tabs.
+A4: Visual convention and model scope
+B5: Cell category
+C5: Visual treatment
+D5: Reviewer note
+F5: Model scope
+G5: Historical FY22A-FY25E; forecast FY26F-FY30F. FY25 is estimated because public/Aurora latest full actuals in the source pool are FY24. The workbook keeps both retail-shelf top-down and calibrated all-channel producer/channel-pool views so the top-down vs bottom-up gap is visible rather than hidden.
+B6: Hardcoded input / assumption
+C6: Blue font on light-blue fill
+D6: Refresh as diligence arrives; source/vintage shown in Source column.
+B7: Same-tab calculation
+C7: Black font, no fill
+D7: Formula references cells on same worksheet.
+B8: Cross-sheet reference
+C8: Green font
+D8: Formula references another worksheet.
+B9: Key output
+C9: Bold on light-green fill
+D9: Primary model output read by deal team.
+A11: Source index used for refreshable assumptions
+B12: Source / file
+C12: Date / vintage
+D12: Inputs used
+E12: Reliability / caveat
+B13: Aurora Eggs draft preliminary IM
+C13: 28 Feb 2026
+D13: FY22-FY24 revenue/EBITDA/volume, sell-side FY25-FY30 revenue path, claimed capex and transition status
+E13: Sell-side; must be pressure-tested
+B14: Broker outreach + Halberd internal brief
+C14: 20 Apr / 4 May 2026
+D14: 610k layer hens, 40/30/30 production mix, ~70% retail, #2 share 17-19%
+E14: Broker/internal screening; triangulate
+B15: Calthorpe expert transcripts Parts 1-3, 4, 5, 7
+C15: 6-19 May 2026 / supplier annex 3 Jun 2026
+D15: Flock, channel mix, premium path, conversion capex/timing, unit economics, input-cost sensitivities
+E15: Expert view; source of current-era estimates
+B16: EPFNZ / Marsden transcript
+C16: 7 May 2026
+D16: 229 eggs per capita, official 3.4-3.5M flock, 33/33/34 official mix, channel shares, Phase 2 framing
+E16: Industry association; no company-level data
+B17: ACII Wave 11 + Egg Addendum
+C17: Feb-Mar 2026
+D17: Per-capita forecast, dietary tailwinds, plant-based displacement, trade-down and WTP
+E17: Consumer survey; commissioned cut
+B18: RetailIQ NZ Q1 2026 scan
+C18: 1 Jan-31 Mar 2026
+D18: Shelf prices, tier volumes within scan, own/cross elasticity
+E18: Q1-only scan; use prices/elasticity, not sole sizing anchor
+B19: NZ supermarket cage-free commitments summary
+C19: Compiled Sep 2025
+D19: Foodstuffs and Woolworths packaged shell-egg cage-free deadline end-2027
+E19: Public commitments, private-sector not regulation
+B20: Halberd central financial assumptions
+C20: Apr 2026
+D20: New Zealand CPI 2.7%
+E20: House view, quarterly refresh
+A23: Demand and channel assumptions
+B24: Input
+C24: Unit
+D24: FY22A
+E24: FY23A
+F24: FY24A
+G24: FY25E
+H24: FY26F
+I24: FY27F
+J24: FY28F
+K24: FY29F
+L24: FY30F
+M24: Source / vintage / note
+B25: NZ population
+C25: M people
+D25: 5.12729
+E25: 5.17344
+F25: 5.22
+G25: 5.26698
+H25: 5.31438
+I25: 5.36221
+J25: 5.41047
+K25: 5.45917
+L25: 5.5083
+B26: Per-capita egg consumption
+C26: eggs/person/yr
+D26: 224
+E26: 226
+F26: 227
+G26: 229
+H26: 230
+I26: 232
+J26: 233
+K26: 234
+L26: 235
+B27: Plant-based displacement - Base
+C27: % gross demand
+D27: 0
+E27: 0
+F27: 0
+G27: 0
+H27: 0
+I27: 0
+J27: 0.005
+K27: 0.008
+L27: 0.01
+B28: Plant-based displacement - Downside
+C28: % gross demand
+D28: 0
+E28: 0
+F28: 0
+G28: 0
+H28: 0
+I28: 0
+J28: 0.01
+K28: 0.018
+L28: 0.025
+B29: Plant-based displacement - Upside
+C29: % gross demand
+D29: 0
+E29: 0
+F29: 0
+G29: 0
+H29: 0
+I29: 0
+J29: 0
+K29: 0
+L29: 0
+B30: Retail grocery volume share
+C30: % total volume
+D30: 0.72
+E30: 0.72
+F30: 0.72
+G30: 0.72
+H30: 0.72
+I30: 0.72
+J30: 0.72
+K30: 0.72
+L30: 0.72
+B31: Foodservice volume share
+C31: % total volume
+D31: 0.15
+E31: 0.15
+F31: 0.15
+G31: 0.15
+H31: 0.15
+I31: 0.15
+J31: 0.15
+K31: 0.15
+L31: 0.15
+B32: Industrial volume share
+C32: % total volume
+D32: 0.1
+E32: 0.1
+F32: 0.1
+G32: 0.1
+H32: 0.1
+I32: 0.1
+J32: 0.1
+K32: 0.1
+L32: 0.1
+B33: Direct / institutional / other share
+C33: % total volume
+D33: 0.03
+E33: 0.03
+F33: 0.03
+G33: 0.03
+H33: 0.03
+I33: 0.03
+J33: 0.03
+K33: 0.03
+L33: 0.03
+A35: Production-system, price and sizing anchors
+B36: Input
+C36: Unit
+D36: FY22A
+E36: FY23A
+F36: FY24A
+G36: FY25E
+H36: FY26F
+I36: FY27F
+J36: FY28F
+K36: FY29F
+L36: FY30F
+M36: Source / vintage / note
+B37: Colony share
+C37: % layer flock / volume
+D37: 0.33
+E37: 0.36
+F37: 0.38
+G37: 0.4
+H37: 0.4
+B38: Barn share
+C38: % layer flock / volume
+D38: 0.33
+E38: 0.29
+F38: 0.24
+G38: 0.22
+H38: 0.2
+B39: FR commodity share
+C39: % layer flock / volume
+D39: 0.31
+E39: 0.31
+F39: 0.34
+G39: 0.34
+H39: 0.36
+B40: Pasture / specialty share
+C40: % layer flock / volume
+D40: 0.03
+E40: 0.04
+F40: 0.04
+G40: 0.04
+H40: 0.04
+B41: Avg retail shelf price - historical top-down
+C41: NZ$/doz
+D41: 5.75
+E41: 6.05
+F41: 6.39976
+G41: 6.7
+A44: Point assumptions (base / low / high)
+B45: Input
+C45: Unit
+D45: Base
+E45: Low / downside
+F45: High / upside
+G45: Source / vintage / note
+B46: FY26 retail shelf price - colony
+C46: NZ$/doz
+D46: 5.6
+E46: 5.4
+F46: 5.8
+G46: Calthorpe Part 4 (13 May 2026): colony dozen retails ~NZ$5.40-5.80; midpoint NZ$5.60.
+B47: FY26 retail shelf price - barn
+C47: NZ$/doz
+D47: 7
+E47: 6.8
+F47: 7.2
+G47: Calthorpe Part 4: barn dozen retails ~NZ$6.80-7.20; RetailIQ Q1 2026 supports NZ$7-8 shelf depending banner.
+B48: FY26 retail shelf price - pasture/specialty
+C48: NZ$/doz
+D48: 14
+E48: 13
+F48: 15
+G48: RetailIQ NZ Q1 2026 scan: pasture-raised 1-doz packs around NZ$13.99-14.99; midpoint rounded.
+B49: FY26 foodservice price - colony
+C49: NZ$/doz
+D49: 3.8
+E49: 3.6
+F49: 4
+G49: Calthorpe Part 4: foodservice barn gate NZ$3.80-4.20 plus distributor margin; colony/value product assumed at lower end.
+B50: FY26 foodservice price - barn
+C50: NZ$/doz
+D50: 4.6
+E50: 4.4
+F50: 4.8
+G50: Calthorpe Part 4: producer gate NZ$3.80-4.20 + 12-18% distributor margin; midpoint channel price approx. NZ$4.60.
+B51: FY26 industrial price - colony
+C51: NZ$/doz
+D51: 3.4
+E51: 3.2
+F51: 3.6
+G51: Calthorpe Part 4: industrial shell producer gate NZ$3.20-3.60/doz; colony/value assumed at midpoint.
+B52: FY26 industrial price - barn
+C52: NZ$/doz
+D52: 3.6
+E52: 3.4
+F52: 3.8
+G52: Calthorpe Part 4 industrial shell range; barn assumed slight premium to colony.
+B53: FY26 direct / DTC price - colony
+C53: NZ$/doz
+D53: 6
+E53: 5.6
+F53: 6.4
+G53: Deal-team estimate for farmgate/direct channel; direct is small residual, premium-weighted.
+B54: FY26 direct / DTC price - barn
+C54: NZ$/doz
+D54: 7.5
+E54: 7
+F54: 8
+G54: Deal-team estimate cross-checked against RetailIQ Q1 2026 shelf price levels; low model weight.
+B55: FY26 direct / DTC price - FR commodity
+C55: NZ$/doz
+D55: 9.5
+E55: 9
+F55: 10
+G55: Deal-team estimate; direct/free-range carries above-retail premium at farmgate/DTC specialty outlets.
+B56: FY26 direct / DTC price - pasture/specialty
+C56: NZ$/doz
+D56: 15
+E56: 14
+F56: 16
+G56: RetailIQ Q1 2026 + ACII WTP; specialty premium is small but high-price.
+B57: Annual price inflation / pass-through
+C57: % pa
+D57: 0.027
+E57: 0.015
+F57: 0.05
+G57: Halberd central financial assumptions (Apr 2026): New Zealand CPI 2.7%; low/high sensitivity for input-cost pass-through.
+B58: FY26 all-channel bottom-up anchor
+C58: NZ$M
+D58: 540
+E58: 535
+F58: 545
+G58: Calthorpe Part 3 (11 May 2026): bottom-up production/channel value approx. NZ$535-545M; model calibrates raw price x volume to midpoint.
+B59: FY24 retail top-down anchor
+C59: NZ$M
+D59: 455
+E59: 445
+F59: 465
+G59: Antipodean Agri research Q3 2025 / Calthorpe Part 3: NZ retail shell-egg market approx. NZ$455M for FY24.
+B60: Top-down to all-channel uplift
+C60: % retail value
+D60: 0.19
+E60: 0.15
+F60: 0.25
+G60: Calthorpe Part 3: bottom-up exceeds retail-only top-down by approx. 19%; gap is foodservice, industrial, own-use/institutional/direct.
+B61: National layer flock - FY26 current
+C61: M hens
+D61: 3.75
+E61: 3.4
+F61: 3.9
+G61: Calthorpe Part 1/2: current bottom-up 3.7-3.8M vs official MPI 3.4-3.5M; use 3.75M central.
+B62: Layer productivity
+C62: eggs/hen/yr
+D62: 300
+E62: 290
+F62: 305
+G62: EPFNZ (7 May 2026): 290-305 eggs/layer/yr; Calthorpe bottom-up uses 300.
+A65: Free-range premium path by scenario
+B66: Scenario
+C66: Source / mechanic
+D66: FY26F
+E66: FY27F
+F66: FY28F
+G66: FY29F
+H66: FY30F
+B67: Base case
+C67: Calthorpe Part 3 central path 18% FY26 -> 14% FY27 -> 12% FY28; downside 8-10% if barn oversupply; upside 14-15% if marginal barn capacity does not arrive.
+D67: 0.18
+E67: 0.14
+F67: 0.12
+G67: 0.12
+H67: 0.12
+B68: Upside / tight supply
+C68: Calthorpe Part 3 central path 18% FY26 -> 14% FY27 -> 12% FY28; downside 8-10% if barn oversupply; upside 14-15% if marginal barn capacity does not arrive.
+D68: 0.18
+E68: 0.15
+F68: 0.15
+G68: 0.15
+H68: 0.15
+B69: Downside / delay
+C69: Calthorpe Part 3 central path 18% FY26 -> 14% FY27 -> 12% FY28; downside 8-10% if barn oversupply; upside 14-15% if marginal barn capacity does not arrive.
+D69: 0.18
+E69: 0.12
+F69: 0.08
+G69: 0.08
+H69: 0.08
+A72: Consumer sensitivity, Aurora data and cost / supply sensitivities
+B73: Input
+C73: Unit
+D73: Base
+E73: Low / downside
+F73: High / upside
+G73: Source / vintage / note
+B74: FR commodity own-price elasticity
+C74: elasticity
+D74: -1.34
+E74: -1.1
+F74: -1.6
+G74: RetailIQ NZ Q1 2026 scan: FR commodity own-price elasticity -1.34 (0.19), significant at 99%.
+B75: Barn own-price elasticity
+C75: elasticity
+D75: -0.81
+E75: -0.6
+F75: -1
+G75: RetailIQ NZ Q1 2026 scan: barn own-price elasticity -0.81 (0.21).
+B76: Barn -> FR cross-price elasticity
+C76: elasticity
+D76: 0.62
+E76: 0.5
+F76: 0.75
+G76: RetailIQ NZ Q1 2026 scan: when barn prices rise, FR commodity gains; matrix row Barn -> column FR commodity +0.62.
+B77: FR -> barn cross-price elasticity
+C77: elasticity
+D77: 0.71
+E77: 0.55
+F77: 0.85
+G77: RetailIQ NZ Q1 2026 scan: when FR commodity prices rise, barn gains; matrix row FR -> column Barn +0.71.
+B78: FR buyers actual trade-down
+C78: % buyers
+D78: 0.21
+E78: 0.2
+F78: 0.25
+G78: ACII Egg Addendum (Mar 2026): 21% of free-range buyers actually switched within 12 weeks of NZ$30/week budget tightening; Calthorpe cites 20-25%.
+B79: Aurora layer flock
+C79: 000 hens
+D79: 610
+E79: 600
+F79: 620
+G79: Broker outreach (20 Apr 2026) and Halberd internal brief (4 May 2026): approx. 610k layer hens.
+B80: Aurora colony share
+C80: % flock
+D80: 0.4
+E80: 0.38
+F80: 0.42
+G80: Broker outreach / internal brief: 40% colony / 30% barn / 30% free-range.
+B81: Aurora barn share
+C81: % flock
+D81: 0.3
+E81: 0.28
+F81: 0.32
+G81: Broker outreach / internal brief: 40% colony / 30% barn / 30% free-range.
+B82: Aurora free-range share
+C82: % flock
+D82: 0.3
+E82: 0.28
+F82: 0.32
+G82: Broker outreach / internal brief: 40% colony / 30% barn / 30% free-range; Calthorpe confirms broad 40/30/30 from Mark McKenna comments.
+B83: Aurora retail channel share
+C83: % revenue/volume
+D83: 0.72
+E83: 0.7
+F83: 0.75
+G83: Calthorpe Part 2: Aurora approx. 72% retail; broker outreach says ~70% retail.
+B84: Aurora foodservice share
+C84: % revenue/volume
+D84: 0.22
+E84: 0.2
+F84: 0.25
+G84: Calthorpe Part 2: Aurora approx. 22% foodservice; broker outreach says ~25%.
+B85: Aurora industrial share
+C85: % revenue/volume
+D85: 0.05
+E85: 0.04
+F85: 0.06
+G85: Calthorpe Part 2: Aurora approx. 5% industrial; broker outreach says ~5%.
+B86: Aurora direct / other share
+C86: % revenue/volume
+D86: 0.01
+E86: 0
+F86: 0.02
+G86: Residual to sum channel mix; direct/farmgate not a focus for Aurora.
+B87: Conversion capex / colony bird
+C87: NZ$/bird
+D87: 55
+E87: 45
+F87: 65
+G87: Calthorpe Part 2: NZ$45-65/bird all-in; Aurora expected mid-range NZ$52-58; EPFNZ corroborates low-40s to high-60s.
+B88: Consent lead time
+C88: months
+D88: 6
+E88: 4
+F88: 12
+G88: Calthorpe Part 2: like-for-like 4-6 months if no notification; 9-12 months if public notification.
+B89: Physical build time
+C89: months
+D89: 15
+E89: 12
+F89: 18
+G89: Calthorpe Part 2 / EPFNZ: 12-18 months once consents granted; Aurora likely 14-16 if existing envelopes reused.
+B90: DOC / pullet lead time
+C90: months
+D90: 7.5
+E90: 6
+F90: 9
+G90: Calthorpe Part 2 and supplier annex: 6-9 months order-to-delivery for meaningful pullet/DOC orders.
+B91: Equipment lead time
+C91: months
+D91: 11
+E91: 9
+F91: 14
+G91: Supplier exposure annex / Calthorpe Part 7: 9-14 months for full barn fit-out from order to commissioning.
+B92: Feed cost per dozen
+C92: NZ$/doz
+D92: 1.98
+E92: 1.85
+F92: 2.1
+G92: Supplier exposure annex (3 Jun 2026): FY24 feed cost NZ$1.85-2.10/doz depending system.
+B93: Feed share of variable cost
+C93: % variable cost
+D93: 0.6
+E93: 0.55
+F93: 0.65
+G93: Supplier exposure annex / Calthorpe Part 7: feed 55-65% of variable cost.
+B94: 10% grain spike margin hit
+C94: bps of revenue
+D94: 0.0095
+E94: 0.008
+F94: 0.011
+G94: Supplier exposure annex: 10% spot grain spike compresses Aurora gross margin 80-110 bps for one to two quarters before pass-through.
+B95: Electricity tariff step-up
+C95: % increase
+D95: 0.2
+E95: 0.18
+F95: 0.22
+G95: Supplier exposure annex: late-2027/28 tariff renewal risk +18-22% cumulative electricity inflation.
+B96: Electricity margin hit
+C96: bps of revenue
+D96: 0.0185
+E96: 0.015
+F96: 0.022
+G96: Supplier exposure annex: 150-220 bps margin headwind on colony/barn lines if pass-through lags.
+B97: Labour share of variable cost
+C97: % variable cost
+D97: 0.2
+E97: 0.18
+F97: 0.22
+G97: Supplier exposure annex: Aurora labour approx. 18-22% of variable cost.
+B98: Labour wage shock
+C98: % wage increase
+D98: 0.05
+E98: 0.03
+F98: 0.07
+G98: Sensitivity for migrant-policy / wage pressure through 2026-28; source: supplier exposure annex.
+B99: ETS re-inclusion exposure - Aurora
+C99: NZ$M pa
+D99: 1
+E99: 0.5
+F99: 1.5
+G99: Supplier exposure annex: if agriculture re-included, Aurora annual exposure NZ$0.5-1.5M depending scope/free allocation.
+B100: Delay revenue hit - Aurora 12mo
+C100: NZ$M
+D100: 14
+E100: 10
+F100: 18
+G100: Calthorpe Part 3: if 244k colony birds lose retail access, approx. NZ$14M annual revenue hit.
+B101: Delay EBITDA hit - Aurora 12mo
+C101: NZ$M
+D101: 3.5
+E101: 3
+F101: 4
+G101: Calthorpe Part 3: 12-month slippage could cost NZ$3-4M EBITDA; midpoint NZ$3.5M.
+B103: Refresh note
+C103: When management data arrives, update blue assumption cells first, then check green outputs on the Forecast and Transition Scenarios tabs. The model intentionally preserves contested source tensions: official 2022 mix vs current expert read; sell-side capex/timeline vs expert capex/timeline; broker free-range premium vs retail-buyer evidence.
+=== Sheet: Historical Sizing ===
+A1: Historical market sizing (top-down and bottom-up bridge)
+A2: Uses FY24 NZ$455M retail shell-egg market as the top-down anchor; the residual uplift to all-channel reflects foodservice, industrial, direct/institutional and own-use volumes that are invisible in retail-only data. FY25 is a bridge estimate.
+A5: Metric
+B5: FY22A
+C5: FY23A
+D5: FY24A
+E5: FY25E
+F5: Source / calc note
+A7: A. Top-down retail shelf market
+A8: NZ population
+B8: 5.12729
+C8: 5.17344
+D8: 5.22
+E8: 5.26698
+F8: Treasury demographic baseline / 0.9% pa short-run assumption.
+A9: Per-capita egg consumption
+B9: 224
+C9: 226
+D9: 227
+E9: 229
+F9: ACII Wave 11 actual/projection; FY22-FY23 estimated from EPFNZ trend.
+A10: Gross egg demand
+B10: 95.7095
+C10: 97.4331
+D10: 98.745
+E10: 100.512
+F10: Population × per-capita / 12.
+A11: Retail volume share
+B11: 0.72
+C11: 0.72
+D11: 0.72
+E11: 0.72
+F11: Retail share 72% within EPFNZ/Calthorpe 70-75% range.
+A12: Retail egg volume
+B12: 68.9108
+C12: 70.1518
+D12: 71.0964
+E12: 72.3683
+F12: Gross demand × retail share.
+A13: Avg retail shelf price
+B13: 5.75
+C13: 6.05
+D13: 6.39976
+E13: 6.7
+F13: FY24 solved to tie NZ$455M; other years estimated until retailer history arrives.
+A14: Retail shelf market size
+B14: 396.237
+C14: 424.419
+D14: 455
+E14: 484.868
+F14: Retail top-down shelf value: retail dozens × avg shelf price.
+A15: YoY retail market growth
+C15: 0.0711224
+D15: 0.0720548
+E15: 0.0656432
+F15: Growth in retail shelf market.
+A16: All-channel uplift vs retail-only
+B16: 0.19
+C16: 0.19
+D16: 0.19
+E16: 0.19
+F16: 19% uplift from retail top-down to all-channel Calthorpe bottom-up.
+A17: All-channel market value
+B17: 471.522
+C17: 505.058
+D17: 541.45
+E17: 576.992
+F17: All-channel market value estimate; use as broader market-size lens.
+A18: Non-retail / missing channel value
+B18: 75.2851
+C18: 80.6395
+D18: 86.45
+E18: 92.1249
+F18: Value missing from retail-only lens (foodservice, industrial, own-use, direct).
+A21: B. Channel segmentation (value allocation of all-channel market)
+A22: Channel value (NZ$M)
+B22: FY22A
+C22: FY23A
+D22: FY24A
+E22: FY25E
+F22: Method / note
+A23: Retail grocery
+B23: 396.237
+C23: 424.419
+D23: 455
+E23: 484.868
+F23: Retail shelf top-down value from section A.
+A24: Foodservice
+B24: 40.3313
+C24: 43.1997
+D24: 46.3125
+E24: 49.3526
+F24: Non-retail gap allocated by channel volume shares.
+A25: Industrial
+B25: 26.8875
+C25: 28.7998
+D25: 30.875
+E25: 32.9017
+F25: Non-retail gap allocated by channel volume shares.
+A26: Direct / institutional / other
+B26: 8.06626
+C26: 8.63995
+D26: 9.2625
+E26: 9.87052
+F26: Residual includes direct, institutional and own-use; split is provisional.
+A27: Total all-channel
+B27: 471.522
+C27: 505.058
+D27: 541.45
+E27: 576.992
+F27: Check: equals all-channel market value.
+A30: C. Production-system segmentation (retail value proxy)
+A31: Production system retail value (NZ$M)
+B31: FY22A
+C31: FY23A
+D31: FY24A
+E31: FY25E
+F31: Method / note
+A32: Colony
+B32: 98.9656
+C32: 115.205
+D32: 129.756
+E32: 149.94
+F32: Volume mix × relative price index; official FY22 mix and current-era drift are source-contested.
+A33: Barn
+B33: 123.707
+C33: 116.005
+D33: 102.439
+E33: 103.084
+F33: Barn index = 1.00.
+A34: Free-range commodity
+B34: 151.072
+C34: 161.207
+D34: 188.659
+E34: 194.359
+F34: Free-range index uses 30% historical premium and FY25 compression.
+A35: Pasture / specialty
+B35: 22.4922
+C35: 32.0014
+D35: 34.1463
+E35: 37.4849
+F35: Specialty/pasture under 5% flock but high price index.
+A36: Total retail
+B36: 396.237
+C36: 424.419
+D36: 455
+E36: 484.868
+F36: Check: equals retail shelf market size.
+A39: D. Aurora historical data and market-share read-through
+A40: Aurora metric
+B40: FY22A
+C40: FY23A
+D40: FY24A
+E40: FY25E
+F40: Source / note
+A41: Aurora revenue
+B41: 76.5
+C41: 80.1
+D41: 84.6
+E41: 90.5
+F41: FY22-FY24 actuals + FY25E from Aurora draft IM (28 Feb 2026).
+A42: Aurora volume
+B42: 11.8
+C42: 12.4
+D42: 13.1
+E42: 13.886
+F42: FY22-FY24 from Aurora draft IM; FY25E estimated at +6% volume growth until management volume data arrives.
+A43: Aurora EBITDA
+B43: 8.9
+C43: 9.7
+D43: 10.8
+E43: 11.5532
+F43: FY22-FY24 from Aurora draft IM; FY25E assumes FY24 margin if not disclosed.
+A44: Aurora EBITDA margin
+B44: 0.11634
+C44: 0.121099
+D44: 0.12766
+E44: 0.12766
+F44: EBITDA / revenue.
+A45: Aurora revenue share of all-channel market
+B45: 0.16224
+C45: 0.158596
+D45: 0.156247
+E45: 0.156848
+F45: Revenue / all-channel market value.
+A46: Aurora volume share of gross egg demand
+B46: 0.12329
+C46: 0.127267
+D46: 0.132665
+E46: 0.138153
+F46: Reported volume / gross national egg demand; lower than 17-19% expert share due definition mismatch / Aurora hidden in public roster.
+A47: Aurora revenue / dozen
+B47: 6.48305
+C47: 6.45968
+D47: 6.45802
+E47: 6.51736
+F47: Revenue per reported dozen; confirm pack / channel definitions in data room.
+A48: Aurora implied eggs / layer (FY24 flock basis)
+B48: 232.131
+C48: 243.934
+D48: 257.705
+E48: 273.167
+F48: Reported dozen volume ×12 / 610k flock; a reconciliation flag, not a biological benchmark.
+=== Sheet: Forecast ===
+A1: 5-year market forecast and sensitivities
+A2: Forecast is demand-driven (population × per-capita eggs, net of consumer-displacement case), then price/mix is linked to the selected cage-free transition scenario. Use the blue dropdowns to change cases.
+A3: Selected transition scenario
+B3: Base case
+D3: Model read
+E3: Base case assumes barn-led compliance by end-2027, FR premium compressing from 18% to 12%, and modest plant-based displacement by FY30. Downside combines retailer-deadline slippage with barn oversupply and higher substitution.
+A4: Selected demand case
+B4: Base
+A6: Metric
+B6: FY26F
+C6: FY27F
+D6: FY28F
+E6: FY29F
+F6: FY30F
+G6: Note
+A8: A. Demand forecast
+A9: NZ population
+B9: 5.31438
+C9: 5.36221
+D9: 5.41047
+E9: 5.45917
+F9: 5.5083
+G9: Treasury/Stats NZ baseline; ~0.9% pa.
+A10: Per-capita egg consumption
+B10: 230
+C10: 232
+D10: 233
+E10: 234
+F10: 235
+G10: ACII Wave 11 projections.
+A11: Gross egg demand
+B11: 101.859
+C11: 103.669
+D11: 105.053
+E11: 106.454
+F11: 107.871
+G11: Population × per-capita / 12.
+A12: Plant-based displacement
+B12: 0
+C12: 0
+D12: 0.005
+E12: 0.008
+F12: 0.01
+G12: Dropdown selects Base / Downside / Upside displacement path.
+A13: Net shell-egg demand
+B13: 101.859
+C13: 103.669
+D13: 104.528
+E13: 105.602
+F13: 106.792
+G13: Gross demand net of selected consumer substitution case.
+A14: YoY net demand growth
+B14: 0.0134061
+C14: 0.0177739
+D14: 0.00828239
+E14: 0.0102752
+F14: 0.011269
+G14: Growth versus FY25 (FY26) or prior year.
+A17: B. Channel volume segmentation (MECE)
+A18: Retail grocery
+B18: 73.3385
+C18: 74.642
+D18: 75.2602
+E18: 76.0335
+F18: 76.8903
+G18: Retail share base 72% of volume.
+A19: Foodservice
+B19: 15.2789
+C19: 15.5504
+D19: 15.6792
+E19: 15.8403
+F19: 16.0188
+G19: Foodservice 15% of volume.
+A20: Industrial
+B20: 10.1859
+C20: 10.3669
+D20: 10.4528
+E20: 10.5602
+F20: 10.6792
+G20: Industrial 10% of volume.
+A21: Direct / other
+B21: 3.05577
+C21: 3.11008
+D21: 3.13584
+E21: 3.16806
+F21: 3.20376
+G21: Direct/institutional/own-use explicit 3% residual.
+A22: Check - total
+B22: 101.859
+C22: 103.669
+D22: 104.528
+E22: 105.602
+F22: 106.792
+G22: Check equals net shell-egg demand.
+A25: C. Production-system mix from selected transition scenario
+A26: Colony share
+B26: 0.4
+C26: 0.18
+D26: 0
+E26: 0
+F26: 0
+G26: Current FY26 estimate 40% colony; scenario moves cohort by end-2027.
+A27: Barn share
+B27: 0.2
+C27: 0.41
+D27: 0.57
+E27: 0.56
+F27: 0.55
+G27: Barn is the primary lower-cost conversion destination in Base.
+A28: Free-range commodity share
+B28: 0.36
+C28: 0.37
+D28: 0.39
+E28: 0.4
+F28: 0.41
+G28: Commodity FR is premium-bearing but price-elastic.
+A29: Pasture / specialty share
+B29: 0.04
+C29: 0.04
+D29: 0.04
+E29: 0.04
+F29: 0.04
+G29: Pasture/specialty small but high-price/durable.
+A30: Check - system mix
+B30: 1
+C30: 1
+D30: 1
+E30: 1
+F30: 1
+G30: Check should equal 100%.
+A31: Stranded colony share
+B31: 0
+C31: 0
+D31: 0
+E31: 0
+F31: 0
+G31: Post-deadline colony share forced out of retail in Downside.
+A32: FR premium over barn
+B32: 0.18
+C32: 0.14
+D32: 0.12
+E32: 0.12
+F32: 0.12
+G32: Scenario-specific premium path; central 18%→14%→12%.
+A35: D. Price/mix build and market-size forecast
+A36: Retail shelf price - colony
+B36: 5.6
+C36: 5.7512
+D36: 5.90648
+E36: 6.06596
+F36: 6.22974
+G36: Calthorpe Part 4 midpoint inflated by NZ CPI.
+A37: Retail shelf price - barn
+B37: 7
+C37: 7.189
+D37: 7.3831
+E37: 7.58245
+F37: 7.78717
+G37: Barn shelf price midpoint inflated by NZ CPI.
+A38: Retail shelf price - FR commodity
+B38: 8.26
+C38: 8.19546
+D38: 8.26908
+E38: 8.49234
+F38: 8.72163
+G38: Barn shelf price × scenario FR premium.
+A39: Retail shelf price - pasture/specialty
+B39: 14
+C39: 14.378
+D39: 14.7662
+E39: 15.1649
+F39: 15.5743
+G39: RetailIQ Q1 2026 specialty price midpoint.
+A40: Weighted retail shelf price
+B40: 7.1736
+C40: 7.59015
+D40: 8.02396
+E40: 8.2497
+F40: 8.48179
+G40: System-mix weighted retail shelf price.
+A41: Retail shelf market value (unscaled)
+B41: 526.101
+C41: 566.544
+D41: 603.885
+E41: 627.254
+F41: 652.168
+G41: Retail top-down shelf-value lens; not calibrated.
+A42: Foodservice weighted channel price
+B42: 4.67446
+C42: 4.93229
+D42: 5.19794
+E42: 5.34307
+F42: 5.49224
+G42: Weighted by production system; FS prices lower than retail shelf.
+A43: Foodservice channel value (raw)
+B43: 71.4204
+C43: 76.6992
+D43: 81.4996
+E43: 84.6359
+F43: 87.9793
+G43: Foodservice volume × weighted FS price.
+A44: Industrial weighted channel price
+B44: 3.60598
+C44: 3.73411
+D44: 3.86721
+E44: 3.97303
+F44: 4.08174
+G44: Industrial price; lower/no full welfare premium.
+A45: Industrial channel value (raw)
+B45: 36.7302
+C45: 38.7114
+D45: 40.4232
+E45: 41.956
+F45: 43.5898
+G45: Industrial volume × weighted industrial price.
+A46: Direct/other weighted channel price
+B46: 7.92
+C46: 8.49329
+D46: 9.04957
+E46: 9.31558
+F46: 9.58935
+G46: Small direct/other channel, premium-weighted.
+A47: Direct/other channel value (raw)
+B47: 24.2017
+C47: 26.4148
+D47: 28.378
+E47: 29.5123
+F47: 30.722
+G47: Direct/other volume × weighted price.
+A48: Raw all-channel value before retail-access haircut
+B48: 658.453
+C48: 708.369
+D48: 754.185
+E48: 783.358
+F48: 814.459
+G48: Raw price × volume before scenario-specific stranded colony haircut.
+A49: Retail-access haircut on stranded colony volume
+B49: 0
+C49: 0
+D49: 0
+E49: 0
+F49: 0
+G49: Downside only: colony after 2027 loses retail access and shifts toward industrial outlet value.
+A50: Raw all-channel value after haircut
+B50: 658.453
+C50: 708.369
+D50: 754.185
+E50: 783.358
+F50: 814.459
+G50: Raw all-channel value after retail-access haircut.
+A51: Calibration factor to Calthorpe bottom-up anchor
+B51: 0.820104
+C51: 0.820104
+D51: 0.820104
+E51: 0.820104
+F51: 0.820104
+G51: Calibration to Calthorpe bottom-up anchor; update when data improves.
+A52: Calibrated all-channel market size
+B52: 540
+C52: 580.936
+D52: 618.51
+E52: 642.435
+F52: 667.941
+G52: Primary market-size forecast (all-channel calibrated).
+A53: YoY calibrated market growth
+B53: -0.0641126
+C53: 0.0758077
+D53: 0.0646787
+E53: 0.0386811
+F53: 0.0397016
+G53: Growth in calibrated market size.
+A54: Implied Aurora revenue share (sell-side path)
+B54: 0.179259
+C54: 0.178161
+D54: 0.178978
+E54: 0.184299
+F54: 0.189688
+G54: Aurora sell-side revenue path / calibrated market size; tests 17-19% share claim.
+A57: E. Calibrated value segmentation (MECE by channel and production system)
+A58: Retail grocery value (calibrated)
+B58: 431.457
+C58: 464.625
+D58: 495.248
+E58: 514.413
+F58: 534.845
+G58: Retail value less stranded-volume haircut, then calibrated.
+A59: Foodservice value (calibrated)
+B59: 58.5722
+C59: 62.9013
+D59: 66.8381
+E59: 69.4102
+F59: 72.1521
+G59: Foodservice value calibrated.
+A60: Industrial value (calibrated)
+B60: 30.1226
+C60: 31.7473
+D60: 33.1512
+E60: 34.4083
+F60: 35.7482
+G60: Industrial value calibrated.
+A61: Direct / other value (calibrated)
+B61: 19.8479
+C61: 21.6629
+D61: 23.2729
+E61: 24.2032
+F61: 25.1952
+G61: Direct/other value calibrated.
+A62: Total channel value
+B62: 540
+C62: 580.936
+D62: 618.51
+E62: 642.435
+F62: 667.941
+G62: Check equals calibrated market size.
+A64: Colony value (calibrated, post-haircut)
+B64: 171.146
+C64: 80.5011
+D64: 0
+E64: 0
+F64: 0
+G64: Colony value net of retail-access haircut.
+A65: Barn value (calibrated)
+B65: 105.505
+C65: 226.072
+D65: 325.455
+E65: 331.752
+F65: 338.397
+G65: Barn value.
+A66: Free-range commodity value (calibrated)
+B66: 222.567
+C66: 231.735
+D66: 248.915
+E66: 264.884
+F66: 281.979
+G66: FR commodity value; premium path selected in scenario.
+A67: Pasture / specialty value (calibrated)
+B67: 40.7818
+C67: 42.6273
+D67: 44.1408
+E67: 45.7984
+F67: 47.565
+G67: Pasture/specialty value.
+A68: Total system value
+B68: 540
+C68: 580.936
+D68: 618.51
+E68: 642.435
+F68: 667.941
+G68: Check equals calibrated market size.
+A72: F. Consumer-demand sensitivity (FY30 volume cases)
+A73: Demand case
+B73: FY30 plant-based displacement
+C73: FY30 net demand (M doz)
+D73: Delta vs base
+E73: Mechanic / note
+A74: Upside
+B74: 0
+C74: 105.053
+D74: 0.525267
+E74: No plant-based displacement; provenance and retailer assortment shield shell eggs.
+A75: Base
+B75: 0.005
+C75: 104.528
+D75: 0
+E75: Partial displacement as plant-based remains niche but grows in flexitarian segment.
+A76: Downside
+B76: 0.01
+C76: 104.003
+D76: -0.525267
+E76: 2.5% displacement by FY30, consistent with top end of ACII contingent risk if retailers range mainstream SKUs.
+A80: Sensitivity
+B80: Input
+C80: Formula / read
+D80: Illustrative impact
+A81: FR commodity price +5%
+B81: -1.34
+C81: FR own-price elasticity × +5% price move
+D81: -0.067
+A82: Barn price +5%
+B82: 0.62
+C82: Barn->FR cross-price elasticity × +5% barn price move
+D82: 0.031
+A83: Budget trade-down
+B83: 0.21
+C83: Actual FR buyers switching to barn/colony under NZ$30/wk budget event
+D83: 0.21
+A86: G. Cost-side and supply-side sensitivities (Aurora impact, NZ$M)
+A87: Sensitivity
+B87: FY26
+C87: FY27
+D87: FY28
+E87: FY29
+F87: FY30
+G87: Mechanic / source
+A89: Feed grain +10% - Base
+B89: 0.4598
+C89: 0.491625
+D89: 0.525825
+E89: 0.5624
+F89: 0.601825
+G89: Supplier annex: 10% spot grain spike compresses gross margin 80-110 bps for one to two quarters; base uses 95 bps for half-year lag.
+A90: Feed grain +10% - Low
+B90: 0.3872
+C90: 0.414
+D90: 0.4428
+E90: 0.4736
+F90: 0.5068
+G90: Low bps case.
+A91: Feed grain +10% - High
+B91: 0.5324
+C91: 0.56925
+D91: 0.60885
+E91: 0.6512
+F91: 0.69685
+G91: High bps case.
+A93: Electricity step-up - Base
+B93: 0
+C93: 0
+D93: 1.16733
+E93: 1.22662
+F93: 1.28917
+G93: Late-2027/28 tariff renewal: 150-220 bps margin hit on colony/barn lines; zero before FY28.
+A94: Electricity step-up - Low
+B94: 0
+C94: 0
+D94: 0.946485
+E94: 0.99456
+F94: 1.04527
+G94: Low bps case.
+A95: Electricity step-up - High
+B95: 0
+C95: 0
+D95: 1.38818
+E95: 1.45869
+F95: 1.53307
+G95: High bps case.
+A97: Labour wage shock - Base
+B97: 0.484
+C97: 0.5175
+D97: 0.5535
+E97: 0.592
+F97: 0.6335
+G97: Labour 18-22% of variable cost × wage shock × 50% pass-through lag.
+A98: Labour wage shock - Low
+B98: 0.26136
+C98: 0.27945
+D98: 0.29889
+E98: 0.31968
+F98: 0.34209
+G98: Low case.
+A99: Labour wage shock - High
+B99: 0.74536
+C99: 0.79695
+D99: 0.85239
+E99: 0.91168
+F99: 0.97559
+G99: High case.
+A101: ETS re-inclusion exposure
+B101: 0
+C101: 0
+D101: 1
+E101: 1
+F101: 1
+G101: ETS re-inclusion risk applied FY28+; Aurora NZ$0.5-1.5M annual range in source.
+A102: 12mo delay EBITDA hit
+B102: 0
+C102: 0
+D102: 0
+E102: 0
+F102: 0
+G102: Calthorpe Part 3 12-month colony transition slippage EBITDA hit, scaled to scenario stranded share.
+A105: Aurora sell-side revenue path used in sensitivity rows: FY26 NZ$96.8M, FY27 NZ$103.5M, FY28 NZ$110.7M, FY29 NZ$118.4M, FY30 NZ$126.7M (Aurora draft IM, 28 Feb 2026).
+=== Sheet: Transition Scenarios ===
+A1: Cage-free transition scenarios
+A2: Named scenarios covering how the national colony cohort, and Aurora's own colony cohort, transition by the end-2027 retailer pledge. These rows feed the Forecast tab scenario selector.
+A4: A. Normalized scenario table (feeds Forecast tab)
+A5: Scenario
+B5: Metric
+C5: FY26F
+D5: FY27F
+E5: FY28F
+F5: FY29F
+G5: FY30F
+H5: Source / mechanic
+A6: Base case
+B6: Colony share
+C6: 0.4
+D6: 0.18
+E6: 0
+F6: 0
+G6: 0
+H6: Barn-led compliant transition: colony cohort exits retail shelves by end-2027; most conversion lands in barn capacity; FR premium compresses per expert central case.
+A7: Base case
+B7: Barn share
+C7: 0.2
+D7: 0.41
+E7: 0.57
+F7: 0.56
+G7: 0.55
+A8: Base case
+B8: Free-range commodity share
+C8: 0.36
+D8: 0.37
+E8: 0.39
+F8: 0.4
+G8: 0.41
+A9: Base case
+B9: Pasture / specialty share
+C9: 0.04
+D9: 0.04
+E9: 0.04
+F9: 0.04
+G9: 0.04
+A10: Base case
+B10: FR premium over barn
+C10: 0.18
+D10: 0.14
+E10: 0.12
+F10: 0.12
+G10: 0.12
+A11: Base case
+B11: Stranded colony share
+C11: 0
+D11: 0
+E11: 0
+F11: 0
+G11: 0
+A12: Base case
+B12: Conversion capex per colony bird
+C12: 55
+D12: 55
+E12: 55
+F12: 55
+G12: 55
+A13: Base case
+B13: Aurora colony share
+C13: 0.4
+D13: 0.2
+E13: 0
+F13: 0
+G13: 0
+A14: Upside / tight supply
+B14: Colony share
+C14: 0.4
+D14: 0.15
+E14: 0
+F14: 0
+G14: 0
+H14: Earlier compliance plus more free-range/specialty conversion; long-tail exits tighten supply and support the free-range premium.
+A15: Upside / tight supply
+B15: Barn share
+C15: 0.2
+D15: 0.38
+E15: 0.48
+F15: 0.47
+G15: 0.46
+A16: Upside / tight supply
+B16: Free-range commodity share
+C16: 0.36
+D16: 0.42
+E16: 0.46
+F16: 0.47
+G16: 0.48
+A17: Upside / tight supply
+B17: Pasture / specialty share
+C17: 0.04
+D17: 0.05
+E17: 0.06
+F17: 0.06
+G17: 0.06
+A18: Upside / tight supply
+B18: FR premium over barn
+C18: 0.18
+D18: 0.15
+E18: 0.15
+F18: 0.15
+G18: 0.15
+A19: Upside / tight supply
+B19: Stranded colony share
+C19: 0
+D19: 0
+E19: 0
+F19: 0
+G19: 0
+A20: Upside / tight supply
+B20: Conversion capex per colony bird
+C20: 60
+D20: 60
+E20: 60
+F20: 60
+G20: 60
+A21: Upside / tight supply
+B21: Aurora colony share
+C21: 0.4
+D21: 0.15
+E21: 0
+F21: 0
+G21: 0
+A22: Downside / delay
+B22: Colony share
+C22: 0.4
+D22: 0.25
+E22: 0.1
+F22: 0.05
+G22: 0
+H22: Consent / DOC / equipment bottlenecks; some colony volume slips beyond the retailer deadline and is forced into lower-price non-retail channels; barn oversupply compresses FR premium.
+A23: Downside / delay
+B23: Barn share
+C23: 0.2
+D23: 0.34
+E23: 0.52
+F23: 0.56
+G23: 0.6
+A24: Downside / delay
+B24: Free-range commodity share
+C24: 0.36
+D24: 0.37
+E24: 0.34
+F24: 0.35
+G24: 0.36
+A25: Downside / delay
+B25: Pasture / specialty share
+C25: 0.04
+D25: 0.04
+E25: 0.04
+F25: 0.04
+G25: 0.04
+A26: Downside / delay
+B26: FR premium over barn
+C26: 0.18
+D26: 0.12
+E26: 0.08
+F26: 0.08
+G26: 0.08
+A27: Downside / delay
+B27: Stranded colony share
+C27: 0
+D27: 0
+E27: 0.1
+F27: 0.05
+G27: 0
+A28: Downside / delay
+B28: Conversion capex per colony bird
+C28: 58
+D28: 58
+E28: 58
+F28: 58
+G28: 58
+A29: Downside / delay
+B29: Aurora colony share
+C29: 0.4
+D29: 0.25
+E29: 0.1
+F29: 0.05
+G29: 0
+A32: B. Scenario definitions and outputs
+A33: Scenario
+B33: Mechanic
+C33: End-2027 compliance
+D33: FY28 colony share
+E33: FY28 FR premium
+F33: Retail-access loss?
+G33: Model implication
+A34: Base case
+B34: Barn-led compliant transition: colony cohort exits retail shelves by end-2027; most conversion lands in barn capacity; FR premium compresses per expert central case.
+C34: Yes
+D34: 0
+E34: 0.12
+F34: No
+G34: Most colony capacity converts to barn; market value grows with modest volume and price/mix, but FR premium compresses.
+A35: Upside / tight supply
+B35: Earlier compliance plus more free-range/specialty conversion; long-tail exits tighten supply and support the free-range premium.
+C35: Yes
+D35: 0
+E35: 0.15
+F35: No
+G35: Tighter cage-free supply supports pricing and specialty/FR mix; higher conversion capex.
+A36: Downside / delay
+B36: Consent / DOC / equipment bottlenecks; some colony volume slips beyond the retailer deadline and is forced into lower-price non-retail channels; barn oversupply compresses FR premium.
+C36: No
+D36: 0.1
+E36: 0.08
+F36: Yes
+G36: Post-deadline colony volume receives retail-access haircut; barn oversupply compresses FR premium.
+A40: C. Aurora colony-to-barn conversion economics
+A41: Metric
+B41: Base
+C41: Low / downside
+D41: High / upside
+E41: Formula / source note
+A42: Aurora layer flock (000 hens)
+B42: 610
+C42: 600
+D42: 620
+E42: Broker outreach / internal brief.
+A43: Aurora colony share
+B43: 0.4
+C43: 0.38
+D43: 0.42
+E43: 40% colony / 30% barn / 30% FR.
+A44: Aurora colony birds (000)
+B44: 244
+C44: 228
+D44: 260.4
+E44: Layer flock × colony share.
+A45: Conversion capex / colony bird
+B45: 55
+C45: 45
+D45: 65
+E45: Calthorpe/EPFNZ NZ$45-65/bird; Aurora mid-range.
+A46: Aurora conversion capex (NZ$M)
+B46: 13.42
+C46: 10.26
+D46: 16.926
+E46: Implied capex: highlights sell-side NZ$8-10M vs expert NZ$11-16M tension.
+A47: Consent + build + DOC lead time (months)
+B47: 21
+C47: 16
+D47: 30
+E47: DOC/pullet lead can run partly in parallel with build; timing risk remains if consents not started.
+A48: 12-month slippage revenue hit (NZ$M)
+B48: 14
+C48: 10
+D48: 18
+E48: Calthorpe Part 3 stranded colony volume math.
+A49: 12-month slippage EBITDA hit (NZ$M)
+B49: 3.5
+C49: 3
+D49: 4
+E49: Calthorpe Part 3: NZ$3-4M EBITDA hit per year of slippage.
+A53: D. Cost-side and supply-side underwriting sensitivities (Aurora lens)
+A54: Sensitivity
+B54: Mechanic
+C54: Base impact
+D54: Low
+E54: High
+F54: Formula / note
+A55: Feed grain spike
+B55: 10% spot grain spike; pass-through lag 1-2 quarters
+C55: 0.4598
+D55: 0.3872
+E55: 0.5324
+F55: Uses supplier annex 80-110 bps margin hit; Forecast tab calculates impact on Aurora revenue.
+A56: Electricity step-up FY28+
+B56: +18-22% tariff renewal; colony/barn lines most exposed
+C56: 1.16733
+D56: 0.946485
+E56: 1.38818
+F56: Uses supplier annex 150-220 bps margin hit on colony/barn revenue after late-2027 tariff renewal.
+A57: Labour wage pressure
+B57: Labour 18-22% of variable cost; wage inflation sensitivity
+C57: 0.5535
+D57: 0.29889
+E57: 0.85239
+F57: Illustrative annual EBITDA pressure from labour wage shock.
+A58: ETS re-inclusion
+B58: Policy reversibility after 2026 election cycle
+C58: 1
+D58: 0.5
+E58: 1.5
+F58: Supplier annex: Aurora NZ$0.5-1.5M annual exposure depending scope/free allocation.
+A59: DOC / equipment lead times
+B59: 6-9 months pullets; 9-14 months equipment; 12-18 months build
+C59: Timing risk
+D59: No slack
+E59: Potential 2Q+ slip
+F59: Supply-side sensitivity is modeled through Downside / delay transition scenario and stranded-volume haircut.

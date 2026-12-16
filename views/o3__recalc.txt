@@ -1,0 +1,312 @@
+=== Sheet: Inputs ===
+A1: Parameter
+B1: Units
+C1: 2022
+D1: 2023
+E1: 2024
+F1: 2025E
+G1: 2026F
+H1: 2027F
+I1: 2028F
+J1: 2029F
+K1: 2030F
+A2: NZ Population
+B2: millions
+C2: 5.08
+D2: 5.12
+E2: 5.17
+F2: 5.21
+G2: 5.25
+H2: 5.29
+I2: 5.33
+J2: 5.37
+K2: 5.41
+A3: Per-capita egg consumption
+B3: eggs/person/yr
+C3: 235
+D3: 238
+E3: 240
+F3: 242
+G3: 244
+H3: 246
+I3: 248
+J3: 250
+K3: 252
+A4: Domestic egg consumption
+B4: mn eggs
+D4: 1193.8
+E4: 1218.56
+F4: 1240.8
+G4: 1260.82
+H4: 1281
+I4: 1301.34
+J4: 1321.84
+K4: 1342.5
+A5: National layer flock
+B5: mn hens
+C5: 3.8
+D5: 3.75
+E5: 3.65
+F5: 3.6
+G5: 3.55
+H5: 3.52
+I5: 3.5
+J5: 3.48
+K5: 3.48
+A6: Average lay rate
+B6: eggs/hen/yr
+C6: 330
+D6: 330
+E6: 325
+F6: 325
+G6: 325
+H6: 325
+I6: 325
+J6: 325
+K6: 325
+A7: Egg production
+B7: mn eggs
+D7: 1254
+E7: 1237.5
+F7: 1186.25
+G7: 1170
+H7: 1153.75
+I7: 1144
+J7: 1137.5
+K7: 1131
+A8: Surplus / (Deficit)
+B8: mn eggs
+D8: -235
+E8: 1016
+F8: 997.5
+G8: 944.25
+H8: 926
+I8: 907.75
+J8: 896
+K8: 887.5
+A9: Colony cages mix
+B9: % of hens
+C9: 70
+D9: 60
+E9: 50
+F9: 40
+G9: 30
+H9: 15
+I9: 5
+J9: 0
+K9: 0
+A10: Barn mix
+B10: % of hens
+C10: 15
+D10: 20
+E10: 25
+F10: 30
+G10: 35
+H10: 45
+I10: 55
+J10: 60
+K10: 60
+A11: Free-range mix
+B11: % of hens
+C11: 15
+D11: 20
+E11: 25
+F11: 30
+G11: 35
+H11: 40
+I11: 40
+J11: 40
+K11: 40
+A12: Aurora flock
+B12: k hens
+C12: 550
+D12: 540
+E12: 530
+F12: 520
+G12: 520
+H12: 520
+I12: 520
+J12: 520
+K12: 520
+A13: Aurora flock share
+B13: %
+D13: 0.144737
+E13: 0.144
+F13: 0.145205
+G13: 0.144444
+H13: 0.146479
+I13: 0.147727
+J13: 0.148571
+K13: 0.149425
+A14: Feed cost index
+B14: 2024=100
+C14: 95
+D14: 102
+E14: 100
+F14: 103
+G14: 105
+H14: 107
+I14: 108
+J14: 109
+K14: 110
+A15: Farm-gate egg price
+B15: NZD/dozen
+C15: 3.1
+D15: 3.4
+E15: 3.6
+F15: 3.7
+G15: 3.8
+H15: 3.85
+I15: 3.9
+J15: 3.95
+K15: 4
+=== Sheet: Market Forecast ===
+A1: Year
+B1: Egg Production (mn)
+C1: Domestic Consumption (mn)
+D1: Surplus/(Deficit) (mn)
+E1: Colony %
+F1: Barn %
+G1: Free-range %
+A2: 2022
+B2: 0
+C2: 235
+D2: 0
+E2: 70
+F2: 15
+G2: 15
+A3: 2023
+B3: 1254
+C3: 238
+D3: -235
+E3: 60
+F3: 20
+G3: 20
+A4: 2024
+B4: 1237.5
+C4: 240
+D4: 1016
+E4: 50
+F4: 25
+G4: 25
+A5: 2025E
+B5: 1186.25
+C5: 242
+D5: 997.5
+E5: 40
+F5: 30
+G5: 30
+A6: 2026F
+B6: 1170
+C6: 244
+D6: 944.25
+E6: 30
+F6: 35
+G6: 35
+A7: 2027F
+B7: 1153.75
+C7: 246
+D7: 926
+E7: 15
+F7: 45
+G7: 40
+A8: 2028F
+B8: 1144
+C8: 248
+D8: 907.75
+E8: 5
+F8: 55
+G8: 40
+A9: 2029F
+B9: 1137.5
+C9: 250
+D9: 896
+E9: 0
+F9: 60
+G9: 40
+A10: 2030F
+B10: 1131
+C10: 252
+D10: 887.5
+E10: 0
+F10: 60
+G10: 40
+=== Sheet: Transition Scenarios ===
+A1: Scenario
+B1: 2025 Colony %
+C1: 2027 Colony %
+D1: Notes
+A2: Base
+B2: 40
+C2: 15
+D2: Gradual transition per retailer pledge
+A3: Slow
+B3: 50
+C3: 25
+D3: Delayed capex results
+A4: Accelerated
+B4: 30
+C4: 5
+D4: Early conversion and decommissioning
+=== Sheet: Sensitivities ===
+A1: Variable
+B1: Low
+C1: Base
+D1: High
+E1: Units
+A2: Per-capita consumption growth
+B2: 0.0%
+C2: 0.3%
+D2: 0.6%
+E2: pct pts/yr
+A3: Feed cost index trend
+B3: -1
+C3: 0
+D3: 1
+E3: index pts/yr
+A4: Farm-gate price elasticity
+B4: -0.2
+C4: -0.15
+D4: -0.1
+E4: elasticity
+=== Sheet: Aurora Detail ===
+A1: Year
+B1: 2022
+C1: 2023
+D1: 2024
+E1: 2025E
+F1: 2026F
+G1: 2027F
+H1: 2028F
+I1: 2029F
+J1: 2030F
+A2: Flock (k hens)
+B2: 550
+C2: 540
+D2: 530
+E2: 520
+F2: 520
+G2: 520
+H2: 520
+I2: 520
+J2: 520
+A3: Production (mn eggs)
+B3: #VALUE!
+C3: #VALUE!
+D3: #VALUE!
+E3: #VALUE!
+F3: #VALUE!
+G3: #VALUE!
+H3: #VALUE!
+I3: #VALUE!
+J3: #VALUE!
+=== Sheet: Readme ===
+A1: NZ Egg Market Model v1.0
+A2: ------------------------------------------------------------
+A3: This workbook provides a historical view (2022-2024) and a five-year forward forecast (2025-2030) of the New Zealand shell-egg market.
+A4: Key features:
+A5:  • Editable Inputs sheet – update yellow cells as new diligence data arrives. Formulas will cascade.
+A6:  • Transition Scenarios – alternative colony-cage exit paths to test sensitivity.
+A7:  • Sensitivities – key demand and cost levers exposed for quick toggling.
+A8:  • Aurora Detail – isolates Aurora Eggs data for share analyses.
+A9: Assumptions are preliminary and must be validated in confirmatory diligence.
