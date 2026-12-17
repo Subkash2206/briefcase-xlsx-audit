@@ -22,7 +22,7 @@ For each workbook I build two text views with the same layout:
 - **raw**: the file as submitted, read without recalculation
 - **recalc**: the same file after LibreOffice recalculates and saves it
 
-Each view is graded against the 12 binary checks for the market-model task (`W1-T2-A-01` to `A-09`, `C-01` to `C-03`) using the AA-Briefcase binary rubric prompt as published, with one added line asking for JSON output. Every (workbook, check, view) is graded 3 times.
+Each view is graded against the 12 binary checks for the market-model task (`W1-T2-A-01` to `A-09`, `C-01` to `C-03`) using the AA-Briefcase binary rubric prompt as published, with one added line asking for JSON output. Each (workbook, check, view) is graded once.
 
 The four workbooks with no blank formulas give identical raw and recalc views, so any disagreement there is judge noise. That is the baseline the two affected workbooks are compared against.
 
@@ -95,7 +95,18 @@ python scripts/run_judge.py         # resumable, writes results/judge_runs.jsonl
 python scripts/analyze.py           # writes results/summary.md
 ```
 
-Judge model defaults to `deepseek-v4-pro`. Set `JUDGE_MODEL`, `JUDGE_BASE_URL` or `REPEATS` to change it.
+The tamper test builds two extra views of the Fable 5 workbook and grades them:
+
+```
+python scripts/make_tampered.py                     # Historical_Sizing only
+set TAMPER_SCOPE=all                                # PowerShell: $env:TAMPER_SCOPE="all"
+python scripts/make_tampered.py                     # every tab
+set MODELS=claude-fable-5
+set VIEWS=tampered,tampered_all
+python scripts/run_judge.py
+```
+
+The judge defaults to `deepseek-v4-flash` with one run per (workbook, check, view), which is what the results above use. Set `JUDGE_MODEL`, `JUDGE_BASE_URL` or `REPEATS` to change it.
 
 ## Data
 

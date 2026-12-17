@@ -17,9 +17,4 @@
 
 ## Run-to-run noise (same view, different repeats)
 
-- claude-4-opus-thinking: 0 unstable (check, view) cells
-- claude-fable-5: 0 unstable (check, view) cells
-- gemini-3-1-pro: 0 unstable (check, view) cells
-- glm-5-2: 0 unstable (check, view) cells
-- gpt-5-5: 0 unstable (check, view) cells
-- o3: 0 unstable (check, view) cells
+Not measured: each (model, check, view) was graded once. Use the control workbooks' raw-vs-recalc disagreement above as the noise estimate.
