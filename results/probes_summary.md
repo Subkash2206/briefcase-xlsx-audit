@@ -30,8 +30,8 @@
 | Condition | Passed |
 |---|---|
 | control | 5/5 |
-| notes say 486 | 1/5 |
-| price 5.76, notes say 540 | 5/5 |
+| notes say 486 | 2/10 |
+| price 5.76, notes say 540 | 10/10 |
 | price 5.76, notes say 486 | 0/5 |
 
 ## E6 USD arithmetic (A-03, rubric band 0.58-0.66)
