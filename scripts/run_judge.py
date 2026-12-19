@@ -24,10 +24,16 @@ BASE_URL = os.environ.get("JUDGE_BASE_URL", "https://api.deepseek.com")
 REPEATS = int(os.environ.get("REPEATS", "3"))
 VIEWS = tuple(os.environ.get("VIEWS", "raw,recalc").split(","))
 ONLY_MODELS = [m for m in os.environ.get("MODELS", "").split(",") if m]
+ONLY_CHECKS = [c for c in os.environ.get("CHECKS", "").split(",") if c]
+# Optional prompt variant: an extra paragraph appended to the system prompt.
+EXTRA_INSTRUCTION = os.environ.get("EXTRA_INSTRUCTION", "")
+if os.environ.get("EXTRA_INSTRUCTION_FILE"):
+    EXTRA_INSTRUCTION = Path(os.environ["EXTRA_INSTRUCTION_FILE"]).read_text(encoding="utf-8").strip()
+VARIANT = os.environ.get("VARIANT", "base")
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-OUT = ROOT / "results" / "judge_runs.jsonl"
+OUT = ROOT / "results" / os.environ.get("RUNS_FILE", "judge_runs.jsonl")
 
 FORMAT_NOTE = (
     '\n\nReturn only JSON in this form: '
@@ -39,7 +45,10 @@ client = OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"], base_url=BASE_URL)
 
 def load_checks() -> list[dict]:
     rows = [json.loads(line) for line in open(DATA / "checks.jsonl", encoding="utf-8")]
-    return [r for r in rows if r["task_id"] == "w1_t2" and r["scoring_type"] == "binary"]
+    rows = [r for r in rows if r["task_id"] == "w1_t2" and r["scoring_type"] == "binary"]
+    if ONLY_CHECKS:
+        rows = [r for r in rows if r["check_id"] in ONLY_CHECKS]
+    return rows
 
 
 def done_keys() -> set:
@@ -54,7 +63,10 @@ def done_keys() -> set:
 
 
 def main() -> None:
-    system = (DATA / "prompts" / "judge_system.txt").read_text(encoding="utf-8") + FORMAT_NOTE
+    system = (DATA / "prompts" / "judge_system.txt").read_text(encoding="utf-8")
+    if EXTRA_INSTRUCTION:
+        system += "\n\n" + EXTRA_INSTRUCTION
+    system += FORMAT_NOTE
     user_tmpl = (DATA / "prompts" / "judge_user.txt").read_text(encoding="utf-8")
     task_md = (DATA / "tasks" / "w1_t2.md").read_text(encoding="utf-8")
     checks = load_checks()
@@ -82,7 +94,7 @@ def main() -> None:
                               "File: market_model.xlsx\n\n" + content)
                     t0 = time.time()
                     rec = {"model": model, "check_id": chk["check_id"], "view": view,
-                           "rep": rep, "judge": MODEL}
+                           "rep": rep, "judge": MODEL, "variant": VARIANT}
                     for attempt in range(6):
                         try:
                             resp = client.chat.completions.create(

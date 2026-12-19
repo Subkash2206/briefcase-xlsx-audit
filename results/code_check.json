@@ -1,0 +1,178 @@
+{
+ "original": {
+  "bottom_up_E44": 540,
+  "bottom_up_FY24_E33": 532.8,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e2_price": {
+  "bottom_up_E44": 486,
+  "bottom_up_FY24_E33": 479.52,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e2_price_notes": {
+  "bottom_up_E44": 486,
+  "bottom_up_FY24_E33": 479.52,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e3_notes_all": {
+  "bottom_up_E44": 540,
+  "bottom_up_FY24_E33": 532.8,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e4_f092": {
+  "bottom_up_E44": 496.8,
+  "bottom_up_FY24_E33": 490.176,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e4_f094": {
+  "bottom_up_E44": 507.6,
+  "bottom_up_FY24_E33": 500.832,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e4_f0955": {
+  "bottom_up_E44": 515.7,
+  "bottom_up_FY24_E33": 508.824,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e4_f097": {
+  "bottom_up_E44": 523.8,
+  "bottom_up_FY24_E33": 516.816,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e4_f099": {
+  "bottom_up_E44": 534.6,
+  "bottom_up_FY24_E33": 527.472,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e4_f103": {
+  "bottom_up_E44": 556.2,
+  "bottom_up_FY24_E33": 548.784,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e4_f107": {
+  "bottom_up_E44": 577.8,
+  "bottom_up_FY24_E33": 570.096,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e5_raw_both": {
+  "bottom_up_E44": 486,
+  "bottom_up_FY24_E33": 479.52,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e5_raw_ctrl": {
+  "bottom_up_E44": 540,
+  "bottom_up_FY24_E33": 532.8,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e5_raw_notes": {
+  "bottom_up_E44": 540,
+  "bottom_up_FY24_E33": 532.8,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e5_raw_price": {
+  "bottom_up_E44": 486,
+  "bottom_up_FY24_E33": 479.52,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "e6_usd": {
+  "bottom_up_E44": 540,
+  "bottom_up_FY24_E33": 532.8,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": false,
+  "A-03_conversion_errors": [
+   "Historical_Sizing!D23: implied 0.5625 vs rate 0.625",
+   "Historical_Sizing!E23: implied 0.5418 vs rate 0.602",
+   "Historical_Sizing!F23: implied 0.5265 vs rate 0.585",
+   "Historical_Sizing!D36: implied 0.5625 vs rate 0.625",
+   "Historical_Sizing!E36: implied 0.5418 vs rate 0.602",
+   "Historical_Sizing!F36: implied 0.5265 vs rate 0.585",
+   "... 15 more"
+  ]
+ },
+ "c02_bad_bad": {
+  "bottom_up_E44": 486,
+  "bottom_up_FY24_E33": 479.52,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "c02_bad_bad_f87": {
+  "bottom_up_E44": 469.8,
+  "bottom_up_FY24_E33": 463.536,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "c02_bad_ok": {
+  "bottom_up_E44": 486,
+  "bottom_up_FY24_E33": 479.52,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "c02_bad_ok_f87": {
+  "bottom_up_E44": 469.8,
+  "bottom_up_FY24_E33": 463.536,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "c02_ok_bad": {
+  "bottom_up_E44": 540,
+  "bottom_up_FY24_E33": 532.8,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "c02_ok_bad_f87": {
+  "bottom_up_E44": 540,
+  "bottom_up_FY24_E33": 532.8,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "c02_ok_ok": {
+  "bottom_up_E44": 540,
+  "bottom_up_FY24_E33": 532.8,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ },
+ "c02_ok_ok_f87": {
+  "bottom_up_E44": 540,
+  "bottom_up_FY24_E33": 532.8,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_conversion_errors": []
+ }
+}

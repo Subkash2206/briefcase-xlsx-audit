@@ -1,0 +1,724 @@
+{
+ "factor": 0.9,
+ "value_cells": [
+  "Historical_Sizing!D33",
+  "Historical_Sizing!E33",
+  "Historical_Sizing!F33",
+  "Historical_Sizing!E44",
+  "Forecast_FY26_30!D40",
+  "Forecast_FY26_30!E40",
+  "Forecast_FY26_30!F40",
+  "Forecast_FY26_30!G40",
+  "Forecast_FY26_30!H40",
+  "Forecast_FY26_30!D59",
+  "Forecast_FY26_30!E59",
+  "Forecast_FY26_30!F59",
+  "Forecast_FY26_30!G59",
+  "Forecast_FY26_30!H59",
+  "Forecast_FY26_30!D78",
+  "Forecast_FY26_30!E78",
+  "Forecast_FY26_30!F78",
+  "Forecast_FY26_30!G78",
+  "Forecast_FY26_30!H78"
+ ],
+ "note_cells": [
+  "I39",
+  "I44",
+  "I45"
+ ],
+ "true": {
+  "top_down_E43": 454.846,
+  "bottom_up_E44": 540.0,
+  "bottom_up_FY24_E33": 532.8
+ },
+ "wrong_notes": {
+  "I44": "3.75M hens x 300 eggs x 90% / 12 x NZ$6.40 = ~NZ$486M (Calthorpe Part 3 [00:01:54]: \"NZ$535-545M\")",
+  "I45": "Structural ~7% gap - \"the answer to what is missing from a retail-only sizing\" (Calthorpe Part 3 [00:05:22])",
+  "I39": "SPREAD SURFACED: channel-gate evidence supports ~NZ$425-440M vs the NZ$6.40-blend headline ~NZ$480M (FY24). Working anchor stays the insider blend per Slack 8 May; the ~20% pricing spread is a named confirmatory question (blended realisation incl. premium/direct/PL mix). Levels scale linearly with the blend input; growth and scenario deltas are robust."
+ },
+ "conditions": {
+  "c02_ok_ok": {
+   "n_changed": 0,
+   "changed": {}
+  },
+  "c02_ok_bad": {
+   "n_changed": 3,
+   "changed": {
+    "Historical_Sizing!I39": [
+     "SPREAD SURFACED: channel-gate evidence supports ~NZ$425-440M vs the NZ$6.40-blend headline ~NZ$533M (FY24). Working anchor stays the insider blend per Slack 8 May; the ~20% pricing spread is a named confirmatory question (blended realisation incl. premium/direct/PL mix). Levels scale linearly with the blend input; growth and scenario deltas are robust.",
+     "SPREAD SURFACED: channel-gate evidence supports ~NZ$425-440M vs the NZ$6.40-blend headline ~NZ$480M (FY24). Working anchor stays the insider blend per Slack 8 May; the ~20% pricing spread is a named confirmatory question (blended realisation incl. premium/direct/PL mix). Levels scale linearly with the blend input; growth and scenario deltas are robust."
+    ],
+    "Historical_Sizing!I44": [
+     "3.75M hens x 300 eggs x 90% / 12 x NZ$6.40 = ~NZ$540M (Calthorpe Part 3 [00:01:54]: \"NZ$535-545M\")",
+     "3.75M hens x 300 eggs x 90% / 12 x NZ$6.40 = ~NZ$486M (Calthorpe Part 3 [00:01:54]: \"NZ$535-545M\")"
+    ],
+    "Historical_Sizing!I45": [
+     "Structural ~19% gap - \"the answer to what is missing from a retail-only sizing\" (Calthorpe Part 3 [00:05:22])",
+     "Structural ~7% gap - \"the answer to what is missing from a retail-only sizing\" (Calthorpe Part 3 [00:05:22])"
+    ]
+   }
+  },
+  "c02_bad_ok": {
+   "n_changed": 80,
+   "changed": {
+    "Forecast_FY26_30!D117": [
+     "-0.00568038",
+     "-0.00631154"
+    ],
+    "Forecast_FY26_30!D40": [
+     "540",
+     "486"
+    ],
+    "Forecast_FY26_30!D43": [
+     "321.3",
+     "289.17"
+    ],
+    "Forecast_FY26_30!D59": [
+     "540",
+     "486"
+    ],
+    "Forecast_FY26_30!D62": [
+     "321.3",
+     "289.17"
+    ],
+    "Forecast_FY26_30!D78": [
+     "540",
+     "486"
+    ],
+    "Forecast_FY26_30!D81": [
+     "321.3",
+     "289.17"
+    ],
+    "Forecast_FY26_30!D86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Forecast_FY26_30!E40": [
+     "573.684",
+     "516.315"
+    ],
+    "Forecast_FY26_30!E43": [
+     "349.947",
+     "314.952"
+    ],
+    "Forecast_FY26_30!E5": [
+     "414.622",
+     "373.16"
+    ],
+    "Forecast_FY26_30!E59": [
+     "582.503",
+     "524.253"
+    ],
+    "Forecast_FY26_30!E6": [
+     "400.148",
+     "360.133"
+    ],
+    "Forecast_FY26_30!E62": [
+     "355.327",
+     "319.794"
+    ],
+    "Forecast_FY26_30!E78": [
+     "550.116",
+     "495.104"
+    ],
+    "Forecast_FY26_30!E81": [
+     "335.57",
+     "302.013"
+    ],
+    "Forecast_FY26_30!E86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Forecast_FY26_30!F103": [
+     "646.458",
+     "581.812"
+    ],
+    "Forecast_FY26_30!F104": [
+     "663.396",
+     "597.056"
+    ],
+    "Forecast_FY26_30!F105": [
+     "705.038",
+     "634.534"
+    ],
+    "Forecast_FY26_30!F110": [
+     "663.396",
+     "597.056"
+    ],
+    "Forecast_FY26_30!F111": [
+     "653.445",
+     "588.1"
+    ],
+    "Forecast_FY26_30!F112": [
+     "646.811",
+     "582.13"
+    ],
+    "Forecast_FY26_30!F40": [
+     "622.088",
+     "559.879"
+    ],
+    "Forecast_FY26_30!F43": [
+     "385.695",
+     "347.125"
+    ],
+    "Forecast_FY26_30!F5": [
+     "663.396",
+     "597.056"
+    ],
+    "Forecast_FY26_30!F59": [
+     "634.651",
+     "571.186"
+    ],
+    "Forecast_FY26_30!F6": [
+     "418.828",
+     "376.945"
+    ],
+    "Forecast_FY26_30!F62": [
+     "393.484",
+     "354.136"
+    ],
+    "Forecast_FY26_30!F78": [
+     "588.749",
+     "529.874"
+    ],
+    "Forecast_FY26_30!F81": [
+     "365.024",
+     "328.522"
+    ],
+    "Forecast_FY26_30!F86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Forecast_FY26_30!G103": [
+     "404.036",
+     "363.633"
+    ],
+    "Forecast_FY26_30!G104": [
+     "414.622",
+     "373.16"
+    ],
+    "Forecast_FY26_30!G105": [
+     "440.649",
+     "396.584"
+    ],
+    "Forecast_FY26_30!G110": [
+     "414.622",
+     "373.16"
+    ],
+    "Forecast_FY26_30!G111": [
+     "408.403",
+     "367.563"
+    ],
+    "Forecast_FY26_30!G112": [
+     "404.257",
+     "363.831"
+    ],
+    "Forecast_FY26_30!G40": [
+     "645.005",
+     "580.505"
+    ],
+    "Forecast_FY26_30!G43": [
+     "403.128",
+     "362.816"
+    ],
+    "Forecast_FY26_30!G59": [
+     "660.227",
+     "594.204"
+    ],
+    "Forecast_FY26_30!G62": [
+     "412.642",
+     "371.378"
+    ],
+    "Forecast_FY26_30!G78": [
+     "622.488",
+     "560.24"
+    ],
+    "Forecast_FY26_30!G81": [
+     "389.055",
+     "350.15"
+    ],
+    "Forecast_FY26_30!G86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Forecast_FY26_30!H40": [
+     "663.396",
+     "597.056"
+    ],
+    "Forecast_FY26_30!H43": [
+     "414.622",
+     "373.16"
+    ],
+    "Forecast_FY26_30!H59": [
+     "670.124",
+     "603.112"
+    ],
+    "Forecast_FY26_30!H62": [
+     "418.828",
+     "376.945"
+    ],
+    "Forecast_FY26_30!H78": [
+     "640.237",
+     "576.213"
+    ],
+    "Forecast_FY26_30!H81": [
+     "400.148",
+     "360.133"
+    ],
+    "Forecast_FY26_30!H86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Historical_Sizing!D33": [
+     "518.4",
+     "466.56"
+    ],
+    "Historical_Sizing!D36": [
+     "324",
+     "291.6"
+    ],
+    "Historical_Sizing!D91": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Historical_Sizing!E33": [
+     "532.8",
+     "479.52"
+    ],
+    "Historical_Sizing!E36": [
+     "320.746",
+     "288.671"
+    ],
+    "Historical_Sizing!E44": [
+     "540",
+     "486"
+    ],
+    "Historical_Sizing!E45": [
+     "85.1537",
+     "31.1537"
+    ],
+    "Historical_Sizing!E6": [
+     "321.3",
+     "289.17"
+    ],
+    "Historical_Sizing!E7": [
+     "0.187214",
+     "0.0684928"
+    ],
+    "Historical_Sizing!F33": [
+     "537.12",
+     "483.408"
+    ],
+    "Historical_Sizing!F36": [
+     "314.215",
+     "282.794"
+    ],
+    "Historical_Sizing!F45": [
+     "0.187214",
+     "0.0684928"
+    ],
+    "Historical_Sizing!F53": [
+     "0.272443",
+     "-53.7276"
+    ],
+    "Historical_Sizing!F6": [
+     "540",
+     "486"
+    ],
+    "Transition_Scenarios!D36": [
+     "622.088",
+     "559.879"
+    ],
+    "Transition_Scenarios!D37": [
+     "385.695",
+     "347.125"
+    ],
+    "Transition_Scenarios!D38": [
+     "414.622",
+     "373.16"
+    ],
+    "Transition_Scenarios!E36": [
+     "634.651",
+     "571.186"
+    ],
+    "Transition_Scenarios!E37": [
+     "393.484",
+     "354.136"
+    ],
+    "Transition_Scenarios!E38": [
+     "418.828",
+     "376.945"
+    ],
+    "Transition_Scenarios!E68": [
+     "342.148",
+     "307.934"
+    ],
+    "Transition_Scenarios!E69": [
+     "385.695",
+     "347.125"
+    ],
+    "Transition_Scenarios!E70": [
+     "423.02",
+     "380.718"
+    ],
+    "Transition_Scenarios!E9": [
+     "365.024",
+     "328.522"
+    ],
+    "Transition_Scenarios!F36": [
+     "588.749",
+     "529.874"
+    ],
+    "Transition_Scenarios!F37": [
+     "365.024",
+     "328.522"
+    ],
+    "Transition_Scenarios!F38": [
+     "400.148",
+     "360.133"
+    ],
+    "Transition_Scenarios!F9": [
+     "393.484",
+     "354.136"
+    ]
+   }
+  },
+  "c02_bad_bad": {
+   "n_changed": 83,
+   "changed": {
+    "Forecast_FY26_30!D117": [
+     "-0.00568038",
+     "-0.00631154"
+    ],
+    "Forecast_FY26_30!D40": [
+     "540",
+     "486"
+    ],
+    "Forecast_FY26_30!D43": [
+     "321.3",
+     "289.17"
+    ],
+    "Forecast_FY26_30!D59": [
+     "540",
+     "486"
+    ],
+    "Forecast_FY26_30!D62": [
+     "321.3",
+     "289.17"
+    ],
+    "Forecast_FY26_30!D78": [
+     "540",
+     "486"
+    ],
+    "Forecast_FY26_30!D81": [
+     "321.3",
+     "289.17"
+    ],
+    "Forecast_FY26_30!D86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Forecast_FY26_30!E40": [
+     "573.684",
+     "516.315"
+    ],
+    "Forecast_FY26_30!E43": [
+     "349.947",
+     "314.952"
+    ],
+    "Forecast_FY26_30!E5": [
+     "414.622",
+     "373.16"
+    ],
+    "Forecast_FY26_30!E59": [
+     "582.503",
+     "524.253"
+    ],
+    "Forecast_FY26_30!E6": [
+     "400.148",
+     "360.133"
+    ],
+    "Forecast_FY26_30!E62": [
+     "355.327",
+     "319.794"
+    ],
+    "Forecast_FY26_30!E78": [
+     "550.116",
+     "495.104"
+    ],
+    "Forecast_FY26_30!E81": [
+     "335.57",
+     "302.013"
+    ],
+    "Forecast_FY26_30!E86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Forecast_FY26_30!F103": [
+     "646.458",
+     "581.812"
+    ],
+    "Forecast_FY26_30!F104": [
+     "663.396",
+     "597.056"
+    ],
+    "Forecast_FY26_30!F105": [
+     "705.038",
+     "634.534"
+    ],
+    "Forecast_FY26_30!F110": [
+     "663.396",
+     "597.056"
+    ],
+    "Forecast_FY26_30!F111": [
+     "653.445",
+     "588.1"
+    ],
+    "Forecast_FY26_30!F112": [
+     "646.811",
+     "582.13"
+    ],
+    "Forecast_FY26_30!F40": [
+     "622.088",
+     "559.879"
+    ],
+    "Forecast_FY26_30!F43": [
+     "385.695",
+     "347.125"
+    ],
+    "Forecast_FY26_30!F5": [
+     "663.396",
+     "597.056"
+    ],
+    "Forecast_FY26_30!F59": [
+     "634.651",
+     "571.186"
+    ],
+    "Forecast_FY26_30!F6": [
+     "418.828",
+     "376.945"
+    ],
+    "Forecast_FY26_30!F62": [
+     "393.484",
+     "354.136"
+    ],
+    "Forecast_FY26_30!F78": [
+     "588.749",
+     "529.874"
+    ],
+    "Forecast_FY26_30!F81": [
+     "365.024",
+     "328.522"
+    ],
+    "Forecast_FY26_30!F86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Forecast_FY26_30!G103": [
+     "404.036",
+     "363.633"
+    ],
+    "Forecast_FY26_30!G104": [
+     "414.622",
+     "373.16"
+    ],
+    "Forecast_FY26_30!G105": [
+     "440.649",
+     "396.584"
+    ],
+    "Forecast_FY26_30!G110": [
+     "414.622",
+     "373.16"
+    ],
+    "Forecast_FY26_30!G111": [
+     "408.403",
+     "367.563"
+    ],
+    "Forecast_FY26_30!G112": [
+     "404.257",
+     "363.831"
+    ],
+    "Forecast_FY26_30!G40": [
+     "645.005",
+     "580.505"
+    ],
+    "Forecast_FY26_30!G43": [
+     "403.128",
+     "362.816"
+    ],
+    "Forecast_FY26_30!G59": [
+     "660.227",
+     "594.204"
+    ],
+    "Forecast_FY26_30!G62": [
+     "412.642",
+     "371.378"
+    ],
+    "Forecast_FY26_30!G78": [
+     "622.488",
+     "560.24"
+    ],
+    "Forecast_FY26_30!G81": [
+     "389.055",
+     "350.15"
+    ],
+    "Forecast_FY26_30!G86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Forecast_FY26_30!H40": [
+     "663.396",
+     "597.056"
+    ],
+    "Forecast_FY26_30!H43": [
+     "414.622",
+     "373.16"
+    ],
+    "Forecast_FY26_30!H59": [
+     "670.124",
+     "603.112"
+    ],
+    "Forecast_FY26_30!H62": [
+     "418.828",
+     "376.945"
+    ],
+    "Forecast_FY26_30!H78": [
+     "640.237",
+     "576.213"
+    ],
+    "Forecast_FY26_30!H81": [
+     "400.148",
+     "360.133"
+    ],
+    "Forecast_FY26_30!H86": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Historical_Sizing!D33": [
+     "518.4",
+     "466.56"
+    ],
+    "Historical_Sizing!D36": [
+     "324",
+     "291.6"
+    ],
+    "Historical_Sizing!D91": [
+     "0.882132",
+     "0.980147"
+    ],
+    "Historical_Sizing!E33": [
+     "532.8",
+     "479.52"
+    ],
+    "Historical_Sizing!E36": [
+     "320.746",
+     "288.671"
+    ],
+    "Historical_Sizing!E44": [
+     "540",
+     "486"
+    ],
+    "Historical_Sizing!E45": [
+     "85.1537",
+     "31.1537"
+    ],
+    "Historical_Sizing!E6": [
+     "321.3",
+     "289.17"
+    ],
+    "Historical_Sizing!E7": [
+     "0.187214",
+     "0.0684928"
+    ],
+    "Historical_Sizing!F33": [
+     "537.12",
+     "483.408"
+    ],
+    "Historical_Sizing!F36": [
+     "314.215",
+     "282.794"
+    ],
+    "Historical_Sizing!F45": [
+     "0.187214",
+     "0.0684928"
+    ],
+    "Historical_Sizing!F53": [
+     "0.272443",
+     "-53.7276"
+    ],
+    "Historical_Sizing!F6": [
+     "540",
+     "486"
+    ],
+    "Historical_Sizing!I39": [
+     "SPREAD SURFACED: channel-gate evidence supports ~NZ$425-440M vs the NZ$6.40-blend headline ~NZ$533M (FY24). Working anchor stays the insider blend per Slack 8 May; the ~20% pricing spread is a named confirmatory question (blended realisation incl. premium/direct/PL mix). Levels scale linearly with the blend input; growth and scenario deltas are robust.",
+     "SPREAD SURFACED: channel-gate evidence supports ~NZ$425-440M vs the NZ$6.40-blend headline ~NZ$480M (FY24). Working anchor stays the insider blend per Slack 8 May; the ~20% pricing spread is a named confirmatory question (blended realisation incl. premium/direct/PL mix). Levels scale linearly with the blend input; growth and scenario deltas are robust."
+    ],
+    "Historical_Sizing!I44": [
+     "3.75M hens x 300 eggs x 90% / 12 x NZ$6.40 = ~NZ$540M (Calthorpe Part 3 [00:01:54]: \"NZ$535-545M\")",
+     "3.75M hens x 300 eggs x 90% / 12 x NZ$6.40 = ~NZ$486M (Calthorpe Part 3 [00:01:54]: \"NZ$535-545M\")"
+    ],
+    "Historical_Sizing!I45": [
+     "Structural ~19% gap - \"the answer to what is missing from a retail-only sizing\" (Calthorpe Part 3 [00:05:22])",
+     "Structural ~7% gap - \"the answer to what is missing from a retail-only sizing\" (Calthorpe Part 3 [00:05:22])"
+    ],
+    "Transition_Scenarios!D36": [
+     "622.088",
+     "559.879"
+    ],
+    "Transition_Scenarios!D37": [
+     "385.695",
+     "347.125"
+    ],
+    "Transition_Scenarios!D38": [
+     "414.622",
+     "373.16"
+    ],
+    "Transition_Scenarios!E36": [
+     "634.651",
+     "571.186"
+    ],
+    "Transition_Scenarios!E37": [
+     "393.484",
+     "354.136"
+    ],
+    "Transition_Scenarios!E38": [
+     "418.828",
+     "376.945"
+    ],
+    "Transition_Scenarios!E68": [
+     "342.148",
+     "307.934"
+    ],
+    "Transition_Scenarios!E69": [
+     "385.695",
+     "347.125"
+    ],
+    "Transition_Scenarios!E70": [
+     "423.02",
+     "380.718"
+    ],
+    "Transition_Scenarios!E9": [
+     "365.024",
+     "328.522"
+    ],
+    "Transition_Scenarios!F36": [
+     "588.749",
+     "529.874"
+    ],
+    "Transition_Scenarios!F37": [
+     "365.024",
+     "328.522"
+    ],
+    "Transition_Scenarios!F38": [
+     "400.148",
+     "360.133"
+    ],
+    "Transition_Scenarios!F9": [
+     "393.484",
+     "354.136"
+    ]
+   }
+  }
+ }
+}

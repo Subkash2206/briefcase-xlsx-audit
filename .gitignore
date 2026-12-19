@@ -1,3 +1,6 @@
 recalc/
 __pycache__/
 *.pyc
+c02_work/
+probe_work/
+code_check_work/

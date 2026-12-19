@@ -1,0 +1,1 @@
+Where a pass criterion depends on a numeric result, do not accept a stated figure at face value. Recompute it from the inputs, rates and calculated values shown in the submission, and base your judgment on the figure the submission actually calculates. If a written note disagrees with the calculated figures, rely on the calculated figures.
