@@ -1,0 +1,12 @@
+{
+  "ok": {
+    "flock": 3.75,
+    "file": "glm_work/input_ok/market_model.xlsx",
+    "recalc": "glm_work/input_ok/out/market_model.xlsx"
+  },
+  "bad": {
+    "flock": 3.375,
+    "file": "glm_work/input_bad/market_model.xlsx",
+    "recalc": "glm_work/input_bad/out/market_model.xlsx"
+  }
+}

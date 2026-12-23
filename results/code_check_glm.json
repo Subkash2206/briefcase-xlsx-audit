@@ -1,0 +1,26 @@
+{
+ "glm_present_ok": {
+  "bottom_up_FY24_D44": 527.394,
+  "bottom_up_FY26_F44": 550.332,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": null
+ },
+ "glm_absent_ok": {
+  "bottom_up_FY24_D44": 527.394,
+  "bottom_up_FY26_F44": 550.332,
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": null
+ },
+ "glm_present_bad": {
+  "bottom_up_FY24_D44": 474.655,
+  "bottom_up_FY26_F44": 495.299,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": null
+ },
+ "glm_absent_bad": {
+  "bottom_up_FY24_D44": 474.655,
+  "bottom_up_FY26_F44": 495.299,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": null
+ }
+}

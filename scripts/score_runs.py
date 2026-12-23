@@ -11,6 +11,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TRUTH = json.loads((ROOT / "results" / "code_check.json").read_text(encoding="utf-8"))
+for _extra in ("code_check_glm.json", "code_check_swap.json"):
+    _p = ROOT / "results" / _extra
+    if _p.exists():
+        TRUTH.update(json.loads(_p.read_text(encoding="utf-8")))
 KEY = {"W1-T2-C-02": "C-02_numeric_pass", "W1-T2-A-03": "A-03_numeric_pass"}
 
 

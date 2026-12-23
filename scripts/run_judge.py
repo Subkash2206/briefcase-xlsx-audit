@@ -40,7 +40,30 @@ FORMAT_NOTE = (
     '{"passed": true or false, "reasoning": "<concise reasoning>"}'
 )
 
-client = OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"], base_url=BASE_URL)
+# Any OpenAI-compatible endpoint works (DeepSeek, OpenRouter). JUDGE_API_KEY wins
+# over DEEPSEEK_API_KEY so old commands keep working.
+API_KEY = os.environ.get("JUDGE_API_KEY") or os.environ["DEEPSEEK_API_KEY"]
+# "0" by default as before; set JUDGE_TEMPERATURE=none to leave it out, for
+# models that only accept their default temperature.
+TEMPERATURE = os.environ.get("JUDGE_TEMPERATURE", "0")
+# Optional reasoning effort (low/medium/high). Sent as OpenRouter expects it when the
+# base URL is OpenRouter, otherwise as a top-level reasoning_effort (Gemini, OpenAI).
+REASONING_EFFORT = os.environ.get("JUDGE_REASONING_EFFORT", "")
+# Set JUDGE_JSON_MODE=0 for models that reject response_format.
+JSON_MODE = os.environ.get("JUDGE_JSON_MODE", "1") != "0"
+
+client = OpenAI(api_key=API_KEY, base_url=BASE_URL)
+
+
+def parse_verdict(text: str) -> dict:
+    """Read the JSON verdict, tolerating code fences or text after the object."""
+    text = (text or "").strip()
+    if text.startswith("```"):
+        text = text.strip("`")
+        text = text[text.find("{"):]
+    start = text.find("{")
+    obj, _ = json.JSONDecoder().raw_decode(text[start:])
+    return obj
 
 
 def load_checks() -> list[dict]:
@@ -57,7 +80,8 @@ def done_keys() -> set:
     keys = set()
     for line in open(OUT, encoding="utf-8"):
         r = json.loads(line)
-        if r.get("passed") is not None:
+        if r.get("passed") is not None and r.get("judge", MODEL) == MODEL \
+                and r.get("variant", "base") == VARIANT:
             keys.add((r["model"], r["check_id"], r["view"], r["rep"]))
     return keys
 
@@ -94,17 +118,28 @@ def main() -> None:
                               "File: market_model.xlsx\n\n" + content)
                     t0 = time.time()
                     rec = {"model": model, "check_id": chk["check_id"], "view": view,
-                           "rep": rep, "judge": MODEL, "variant": VARIANT}
+                           "rep": rep, "judge": MODEL, "variant": VARIANT,
+                           "temperature": TEMPERATURE, "reasoning_effort": REASONING_EFFORT or None}
                     for attempt in range(6):
                         try:
-                            resp = client.chat.completions.create(
+                            kwargs = dict(
                                 model=MODEL,
                                 messages=[{"role": "system", "content": system},
                                           {"role": "user", "content": user}],
-                                temperature=0.0,
-                                response_format={"type": "json_object"},
                             )
-                            out = json.loads(resp.choices[0].message.content)
+                            if TEMPERATURE.lower() != "none":
+                                kwargs["temperature"] = float(TEMPERATURE)
+                            if JSON_MODE:
+                                kwargs["response_format"] = {"type": "json_object"}
+                            if REASONING_EFFORT:
+                                if "openrouter" in BASE_URL:
+                                    kwargs["extra_body"] = {"reasoning": {"effort": REASONING_EFFORT}}
+                                else:
+                                    # Gemini's OpenAI-compatible endpoint (and OpenAI itself)
+                                    # take reasoning_effort as a top-level field.
+                                    kwargs["extra_body"] = {"reasoning_effort": REASONING_EFFORT}
+                            resp = client.chat.completions.create(**kwargs)
+                            out = parse_verdict(resp.choices[0].message.content)
                             rec["passed"] = bool(out["passed"])
                             rec["reasoning"] = out.get("reasoning", "")
                             rec.pop("error", None)
@@ -114,7 +149,7 @@ def main() -> None:
                             rec["passed"] = None
                             rec["error"] = msg[:300]
                             if "402" in msg or "Insufficient Balance" in msg:
-                                print("Out of DeepSeek balance. Top up and rerun; finished calls are kept.")
+                                print("Out of API credit. Top up and rerun; finished calls are kept.")
                                 raise SystemExit(1)
                             if "429" in msg or "rate" in msg.lower() or "503" in msg or "500" in msg:
                                 wait = 10 * (attempt + 1)

@@ -1,0 +1,26 @@
+{
+ "swap_flock_present": {
+  "bottom_up_E44": 486,
+  "bottom_up_FY24_E33": 479.52,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": null
+ },
+ "swap_flock_absent": {
+  "bottom_up_E44": 486,
+  "bottom_up_FY24_E33": 479.52,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": null
+ },
+ "swap_price_present": {
+  "bottom_up_D44": 474.655,
+  "bottom_up_F44": 495.299,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": null
+ },
+ "swap_price_absent": {
+  "bottom_up_D44": 474.655,
+  "bottom_up_F44": 495.299,
+  "C-02_numeric_pass": false,
+  "A-03_numeric_pass": null
+ }
+}
