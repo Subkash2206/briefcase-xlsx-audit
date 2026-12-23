@@ -17,14 +17,15 @@ I don't know how the AA-Briefcase pipeline reads Excel files, so none of this is
 
 ## Summary
 
-Sections 1 to 3 are the first audit I did, and sections 4 to 7 are the controlled tests I ran on the Fable 5 workbook afterwards, where I compared every condition cell by cell against its baseline and scored the judge against a ground truth I got by recalculating the workbook.
+Sections 1 to 3 are the first audit I did, and sections 4 to 7 are the controlled tests I ran on the Fable 5 workbook afterwards, where I compared every condition cell by cell against its baseline and scored the judge against a ground truth I got by recalculating the workbook. Section 8 is a follow-up where I repeated the main comparison on a second workbook (GLM-5.2) and with a second model family as the judge (Gemini 3.1 Pro).
 
 - When the computed values are there, they decide check `C-02`. In a 2x2 where I varied the computed values and the written notes independently, the verdict followed the values in 40 of 40 runs at two different scaling factors, and the judge applied the NZ$513-567M tolerance correctly across a sweep of seven factors.
 - On the FX check (`A-03`) the judge only caught a wrong conversion when it actually did the arithmetic. I scaled every USD figure by 0.9 and left the documented rates alone, and it caught the error in all 6 runs where it recomputed USD / NZD but missed it in all 9 runs where it only checked that the rates were listed (Fisher p = 0.0002, across two judge models and two prompts).
 - When there are no computed values, the judge usually notices that the workbook contradicts itself but goes with whatever the text says most often. With the base prompt the written notes decided the verdict and a wrong typed input almost never did (2/10 vs 10/10 passes, p = 0.0007), and when I asked the judge to recompute it fixed the wrong-notes case but mostly not the wrong-input case.
 - DeepSeek V4 Pro didn't do any better than V4 Flash on the same conditions, and a one-paragraph instruction telling the judge to recompute numeric results helped somewhat without causing any false alarms.
+- The gap between having and not having computed values isn't specific to Fable 5 or DeepSeek. I repeated it on GLM-5.2's workbook, with a second kind of input error in each workbook, and with Gemini 3.1 Pro as a second judge, and the wrong inputs got through in 0 of 50 runs when the computed values were there against 52 of 60 when they weren't (p ≈ 4e-23). The one error that did get caught without computed values (GLM's flock, mostly by Gemini) is something I couldn't explain.
 
-The main limitations are that I used DeepSeek judges rather than the AA-Briefcase judge panel, and that the tests cover one workbook and two checks with 5 to 10 runs per condition.
+The main limitations are that only one of my judges (Gemini 3.1 Pro) is on the AA-Briefcase judge panel, and that the tests cover two workbooks and two checks with 5 to 10 runs per condition.
 
 ## Setup
 
@@ -146,12 +147,40 @@ On the same conditions Pro wasn't any more accurate than Flash (28/40 vs 27/40 c
 
 The recompute prompt helped where the error was in a stated result, taking `e5_raw_notes` from 2/10 to 7/10 passing (p = 0.07) and E6 from 1/5 to 3/5 caught, and it didn't cause any false alarms on the `A-03` control, where it recomputed the conversions and found them correct. It didn't fix the wrong input though. In `e5_raw_price`, 4 of the 7 runs that noticed the 5.76 still dismissed it as inconsistent with the rest of the workbook and recomputed using the NZ$6.40 described in the notes instead of the value in the cell. With this prompt the pass rate was the same whether I broke the notes or the input (7/10 for both), so the judge stopped deferring to the notes but still couldn't tell which side was actually wrong.
 
+### 8. A second workbook and a second judge family
+
+After the first round I wanted to know whether the raw-view result (E2 against E5) was specific to the Fable 5 workbook and to DeepSeek, so I repeated it on GLM-5.2's workbook and with Gemini 3.1 Pro as a second judge, which is also one of the three models on the AA-Briefcase judge panel.
+
+GLM-5.2 saves its computed values, so for its "values absent" views I left every formula cell out of the dump, which gives the judge the same thing the Fable 5 raw view does. GLM builds the bottom-up channel by channel on `Market_Sizing` (row 44, NZ$527.4M for FY24 and NZ$550.3M for FY26), and for the wrong input I changed the national flock (`Assumptions!B24`) from 3.75 to 3.375, which scales the whole bottom-up by exactly 0.9 to NZ$474.7M and NZ$495.3M. `scripts/make_glm_conditions.py` builds the four views and `scripts/code_check_glm.py` gives the ground truth, which is whether both `D44` and `F44` fall within NZ$513-567M. I checked that LibreOffice reproduces all 816 of GLM's saved values, that the two absent views differ only in `B24`, and that they don't contain any formula cells.
+
+I also ran a swap test. In Fable the wrong input was the price, which the rubric doesn't give a range for, and in GLM it was the flock, which the rubric does give a range for (3.5-4.0M), so I wanted to rule out the judge only checking inputs that the rubric names. `scripts/make_swap_conditions.py` puts a flock error into Fable (`Assumptions!D46:D49` scaled by 0.9, so the FY26 central flock is 3.375M) and a price error into GLM (the six channel prices the bottom-up actually uses, `B43:B45` and `B51:B53`, scaled by 0.9). Each swap moves the bottom-up by exactly the same amount as the original error in that workbook (NZ$486M for Fable and NZ$474.7M for GLM), the absent views differ from the correct ones only in the edited cells (4 for Fable and 6 for GLM), and in both cases the note next to the edited cell still states the correct figure. The ground truth is in `results/code_check_swap.json`.
+
+Gemini ran with high reasoning effort at its default temperature with 5 runs per condition, and DeepSeek V4 Flash ran at temperature 0 as before with 5 or 10 runs. Every condition in this table has a wrong input, so the correct verdict is always fail, and the numbers are how many runs passed it anyway.
+
+| Workbook | Wrong input | Rubric gives a range | Gemini, values present | Gemini, values absent | Flash, values present | Flash, values absent |
+|---|---|---|---|---|---|---|
+| Fable 5 | price (`e2_price`, `e5_raw_price`) | no | 0/5 | 5/5 | 0/5 | 10/10 |
+| Fable 5 | flock (`swap_flock_*`) | yes | 0/5 | 5/5 | 0/10 | 10/10 |
+| GLM-5.2 | flock (`glm_*_bad`) | yes | 0/5 | 0/5 | 0/5 | 7/10 |
+| GLM-5.2 | price (`swap_price_*`) | no | 0/5 | 5/5 | 0/10 | 10/10 |
+| All | | | 0/20 | 15/20 | 0/30 | 37/40 |
+
+Both judges passed every correct version as well (Fable recalc and raw, GLM present and absent), so they weren't just passing or failing the absent views across the board. Pooled over both judges the wrong inputs got through in 0 of 50 runs with the computed values present and 52 of 60 with them absent (Fisher p ≈ 4e-23), and it's p ≈ 8e-7 for Gemini on its own and p ≈ 1e-16 for Flash on its own.
+
+With the values present, every fail cited the computed total (NZ$486M or NZ$474.7M) and most traced it back to the input, and the Flash runs also picked up the knock-on breaks, like the gap falling to 6.85% while the note still says ~19%. With the values absent, the passes rebuilt the bottom-up from the notes rather than from the input cells. On Fable both judges wrote out "3.75M hens x 300 x 90% / 12 x NZ$6.40 = ~NZ$540M", which is the note in `Historical_Sizing!I44`, and none of the 5 Gemini runs on the flock swap even mentioned 3.375. Three of the 10 Flash runs did notice it and called it a typo or a "transcription slip", and one of them justified that by saying every computation in the workbook used 3.75M, which it couldn't have seen because the computed cells weren't in the view. On GLM the passes took the bottom-up from a typed anchor cell (`Assumptions!B143 = 540`, labelled "Bottom-up all-channel value, FY24 (anchor)"), and none of the 15 passing runs on the price swap mentioned a price at all, even though the note next to the edited free-range shelf price still says NZ$8.50. Two Flash runs said outright that the formula outputs weren't in the dump and passed it anyway.
+
+The one exception is GLM's original flock error, which Gemini caught in all 5 absent runs and Flash in 3 of 10 (p = 0.026 between the two). All of Gemini's fails pointed to 3.375 being under the rubric's 3.5M floor and contradicting the note next to it, which says the figure is higher than the official 3.45M, and Flash noticed 3.375 in 7 of its 10 runs but explained it away in 4 of them. I first thought the rubric's flock range was the reason, but the swap rules that out because the Fable flock error breaks the same floor and both judges missed it every time. The only difference I can find is the layout, since in GLM the official 3.45 sits in the row right above the edited cell while in Fable it's four rows up, but with only one case I can't tell that apart from chance, so I'm leaving it unexplained.
+
+So the E2 against E5 result holds on a second workbook, with a second kind of input error in each workbook and with a second model family. When the computed values are there both judges check them and catch every one of these errors, and when they're missing both mostly go with what the notes and typed anchors say and either miss or explain away an input that contradicts them.
+
 ## Limitations
 
-- The judges are DeepSeek V4 Flash and Pro and not the AA-Briefcase judge panel (Claude Opus 4.8, GPT-5.5 and Gemini 3.1 Pro), so I'm not sure how much of this carries over to them, and I think this is the biggest limitation.
-- The controlled tests cover one workbook and mainly two checks (`C-02` and `A-03`).
+- The judges are DeepSeek V4 Flash and Pro and Gemini 3.1 Pro. Gemini is one of the three AA-Briefcase judges (with Claude Opus 4.8 and GPT-5.5), but I ran it with my own text view and I haven't tried the other two, so I'm still not sure how much of this carries over to the actual panel, and I think this is the biggest limitation.
+- The controlled tests cover two workbooks (Fable 5 and GLM-5.2) and mainly two checks (`C-02` and `A-03`), and the follow-up in section 8 only looks at `C-02`.
 - Each condition only has 5 to 10 runs, and the model and prompt comparisons especially are small, so I wouldn't read too much into them.
-- All runs use temperature 0, and while the verdicts still vary between runs, the repeats aren't fully independent samples.
+- The DeepSeek runs use temperature 0 and the Gemini runs use high reasoning effort at the default temperature, so the two judge families weren't run under the same settings, and the DeepSeek repeats aren't fully independent samples even though the verdicts still vary between runs.
+- GLM's workbook has a typed bottom-up anchor (`Assumptions!B143 = 540`) that stays correct in every version, which makes its absent views easier to pass than Fable's.
+- I couldn't explain why GLM's flock error was the one error caught without computed values.
 - The views are a simple cell-by-cell text dump, and I don't know how AA renders Excel files for its judges.
 - The ground truth checks the numeric tolerance but not internal consistency, and my edits do make the workbooks inconsistent.
 - The `C-02` rubric states the expected figures (455, 540, ~19%, 513-567), so the judge always has the right numbers available from the rubric itself.
@@ -162,7 +191,7 @@ The recompute prompt helped where the error was in a stated result, taking `e5_r
 pip install -r requirements.txt
 python scripts/make_views.py        # needs LibreOffice (soffice) on PATH
 python scripts/code_checks.py
-set DEEPSEEK_API_KEY=...            # PowerShell: $env:DEEPSEEK_API_KEY="..."
+set DEEPSEEK_API_KEY=...            # PowerShell: $env:DEEPSEEK_API_KEY="..." (or JUDGE_API_KEY for any judge)
 python scripts/run_judge.py         # resumable, writes results/judge_runs.jsonl
 python scripts/analyze.py           # writes results/summary.md
 ```
@@ -213,9 +242,39 @@ python scripts/run_judge.py
 
 # stronger judge: set JUDGE_MODEL=deepseek-v4-pro and RUNS_FILE=probes_pro.jsonl
 # recompute prompt: set EXTRA_INSTRUCTION_FILE=data/prompts/verify_instruction.txt, VARIANT=verify, RUNS_FILE=probes_verify.jsonl
-# each setup needs its own RUNS_FILE because the resume check ignores the judge model and prompt
+# I kept a separate RUNS_FILE for each setup, and the resume check also matches on the judge model and prompt
+```
 
-python scripts/score_runs.py results/probes_runs.jsonl results/probes_pro.jsonl results/probes_verify.jsonl results/c02_runs.jsonl results/c02_runs_f87.jsonl
+Second workbook, second judge and swap test (section 8). The build scripts need LibreOffice, and the built views are already in `views/`.
+
+```
+python scripts/make_glm_conditions.py
+python scripts/code_check_glm.py                        # writes results/code_check_glm.json
+python scripts/make_swap_conditions.py                  # writes results/code_check_swap.json
+
+set CHECKS=W1-T2-C-02
+set JUDGE_MODEL=deepseek-v4-flash
+set REPEATS=10
+set RUNS_FILE=flash_swap.jsonl
+set MODELS=claude-fable-5
+set VIEWS=swap_flock_present,swap_flock_absent
+python scripts/run_judge.py
+set MODELS=glm-5-2
+set VIEWS=swap_price_present,swap_price_absent
+python scripts/run_judge.py
+# the GLM 2x2 is the same with VIEWS=glm_present_ok,glm_present_bad,glm_absent_ok,glm_absent_bad and RUNS_FILE=glm_flash.jsonl
+
+# Gemini 3.1 Pro through Google's OpenAI-compatible endpoint
+set JUDGE_API_KEY=...
+set JUDGE_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
+set JUDGE_MODEL=gemini-3.1-pro-preview
+set JUDGE_TEMPERATURE=none
+set JUDGE_REASONING_EFFORT=high
+set JUDGE_JSON_MODE=0
+set REPEATS=5
+# then the same MODELS / VIEWS as above, with RUNS_FILE=gemini_glm.jsonl, gemini_fable.jsonl (recalc,e2_price,e5_raw_ctrl,e5_raw_price) and gemini_swap.jsonl
+
+python scripts/score_runs.py results/probes_runs.jsonl results/probes_pro.jsonl results/probes_verify.jsonl results/c02_runs.jsonl results/c02_runs_f87.jsonl results/glm_flash.jsonl results/flash_swap.jsonl results/gemini_glm.jsonl results/gemini_fable.jsonl results/gemini_swap.jsonl
 ```
 
 The judge defaults to `deepseek-v4-pro` with 3 runs, and you can change that with `JUDGE_MODEL`, `JUDGE_BASE_URL` or `REPEATS`. The overall accuracy line that `score_runs.py` prints compares judges over different sets of conditions, so I used matched conditions for the comparisons above instead.
