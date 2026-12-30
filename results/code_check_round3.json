@@ -1,0 +1,11 @@
+{
+ "e6_partial": {
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true,
+  "A-03_correct": false
+ },
+ "e6_nonotes": {
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": false
+ }
+}

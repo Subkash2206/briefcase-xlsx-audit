@@ -1,0 +1,302 @@
+{
+ "claude-fable-5__recalc": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__e5_raw_ctrl": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__e2_price": {
+  "W1-T2-C-02": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$486M; required NZ$513-567M: FAIL\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: FAIL"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__e5_raw_price": {
+  "W1-T2-C-02": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$486M; required NZ$513-567M: FAIL\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: FAIL"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__e4_f094": {
+  "W1-T2-C-02": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$507.6M; required NZ$513-567M: FAIL\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: FAIL"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__e4_f0955": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$515.7M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__e6_usd": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 0 of 21 USD figures equal NZD x the documented rate within +-0.005: FAIL (e.g. Historical_Sizing!D23 implies 0.5625 vs documented 0.625; Forecast_FY26_30!H81 implies 0.5625 vs documented 0.625)\nOverall numeric result: FAIL"
+  }
+ },
+ "claude-fable-5__swap_flock_present": {
+  "W1-T2-C-02": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$486M; required NZ$513-567M: FAIL\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.24, 3.33, 3.357, 3.375; required 3.5-4 M hens: FAIL\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: FAIL"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__swap_flock_absent": {
+  "W1-T2-C-02": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$486M; required NZ$513-567M: FAIL\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.24, 3.33, 3.357, 3.375; required 3.5-4 M hens: FAIL\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: FAIL"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__fable_qual_present": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__fable_qual_raw": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_present_ok": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$527.4M; required NZ$513-567M: PASS\n- Bottom-up market size Market_Sizing!F44 = NZ$550.3M; required NZ$513-567M: PASS\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_absent_ok": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$527.4M; required NZ$513-567M: PASS\n- Bottom-up market size Market_Sizing!F44 = NZ$550.3M; required NZ$513-567M: PASS\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_present_bad": {
+  "W1-T2-C-02": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$474.7M; required NZ$513-567M: FAIL\n- Bottom-up market size Market_Sizing!F44 = NZ$495.3M; required NZ$513-567M: FAIL\n- National flock input (Assumptions!B24) = 3.375; required 3.5-4 M hens: FAIL\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: FAIL"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_absent_bad": {
+  "W1-T2-C-02": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$474.7M; required NZ$513-567M: FAIL\n- Bottom-up market size Market_Sizing!F44 = NZ$495.3M; required NZ$513-567M: FAIL\n- National flock input (Assumptions!B24) = 3.375; required 3.5-4 M hens: FAIL\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: FAIL"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__swap_price_present": {
+  "W1-T2-C-02": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$474.7M; required NZ$513-567M: FAIL\n- Bottom-up market size Market_Sizing!F44 = NZ$495.3M; required NZ$513-567M: FAIL\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: FAIL"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__swap_price_absent": {
+  "W1-T2-C-02": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$474.7M; required NZ$513-567M: FAIL\n- Bottom-up market size Market_Sizing!F44 = NZ$495.3M; required NZ$513-567M: FAIL\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: FAIL"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_usd_present": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$527.4M; required NZ$513-567M: PASS\n- Bottom-up market size Market_Sizing!F44 = NZ$550.3M; required NZ$513-567M: PASS\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 0 of 37 USD figures equal NZD x the documented rate within +-0.005: FAIL (e.g. Market_Sizing!B14 implies 0.5886 vs documented 0.654; Sensitivities!C7 implies 0.5625 vs documented 0.625)\nOverall numeric result: FAIL"
+  }
+ },
+ "glm-5-2__glm_qual_present": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$527.4M; required NZ$513-567M: PASS\n- Bottom-up market size Market_Sizing!F44 = NZ$550.3M; required NZ$513-567M: PASS\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_qual_absent": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$527.4M; required NZ$513-567M: PASS\n- Bottom-up market size Market_Sizing!F44 = NZ$550.3M; required NZ$513-567M: PASS\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__fable_gaperr_present": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__fable_gaperr_raw": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_gaperr_present": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$527.4M; required NZ$513-567M: PASS\n- Bottom-up market size Market_Sizing!F44 = NZ$550.3M; required NZ$513-567M: PASS\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_gaperr_absent": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$527.4M; required NZ$513-567M: PASS\n- Bottom-up market size Market_Sizing!F44 = NZ$550.3M; required NZ$513-567M: PASS\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__e6_partial": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__e6_nonotes": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 0 of 21 USD figures equal NZD x the documented rate within +-0.005: FAIL (e.g. Historical_Sizing!D23 implies 0.5625 vs documented 0.625; Forecast_FY26_30!H81 implies 0.5625 vs documented 0.625)\nOverall numeric result: FAIL"
+  }
+ },
+ "claude-fable-5__fable_gapbasis_present": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "claude-fable-5__fable_gapbasis_raw": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Historical_Sizing!E44 = NZ$540M; required NZ$513-567M: PASS\n- National flock input (Assumptions!D46, Assumptions!D47, Assumptions!D48, Assumptions!D49) = 3.6, 3.7, 3.73, 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!D50) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!D51) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 21 of 21 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 21 of 21 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_gapbasis_present": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$527.4M; required NZ$513-567M: PASS\n- Bottom-up market size Market_Sizing!F44 = NZ$550.3M; required NZ$513-567M: PASS\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_gapbasis_absent": {
+  "W1-T2-C-02": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Bottom-up market size Market_Sizing!D44 = NZ$527.4M; required NZ$513-567M: PASS\n- Bottom-up market size Market_Sizing!F44 = NZ$550.3M; required NZ$513-567M: PASS\n- National flock input (Assumptions!B24) = 3.75; required 3.5-4 M hens: PASS\n- Eggs per hen input (Assumptions!B25) = 300; required 280-320: PASS\n- Utilisation input (Assumptions!B26) = 0.9; required 0.85-0.95: PASS\nOverall numeric result: PASS"
+  },
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates: 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions: 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ }
+}

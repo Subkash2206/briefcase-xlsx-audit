@@ -1,0 +1,26 @@
+{
+ "claude-fable-5__recalc": {
+  "W1-T2-A-03": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates (found by label, 33 cells): 33 of 33 within +-0.005 of the central workbook curve: PASS\n- Applied conversions (found by formula, 60 cells): 21 of 60 USD figures equal NZD x the documented rate within +-0.005: FAIL (e.g. Historical_Sizing!E6 implies 0.5355 vs documented 0.595; Transition_Scenarios!E95 implies 0.5580 vs documented 0.62)\nOverall numeric result: FAIL"
+  }
+ },
+ "glm-5-2__glm_present_ok": {
+  "W1-T2-A-03": {
+   "passed": false,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates (found by label, 9 cells): 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions (found by formula, 37 cells): 0 of 37 USD figures equal NZD x the documented rate within +-0.005: FAIL (e.g. Market_Sizing!B14 implies 0.5886 vs documented 0.654; Sensitivities!C7 implies 0.5625 vs documented 0.625)\nOverall numeric result: FAIL"
+  }
+ },
+ "claude-fable-5__e6_usd": {
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates (found by label, 33 cells): 33 of 33 within +-0.005 of the central workbook curve: PASS\n- Applied conversions (found by formula, 60 cells): 60 of 60 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ },
+ "glm-5-2__glm_usd_present": {
+  "W1-T2-A-03": {
+   "passed": true,
+   "evidence": "PROGRAMMATIC CHECK REPORT. These results were computed by recalculating the workbook in LibreOffice and testing the numeric criteria of this check in code.\n- Documented FX rates (found by label, 9 cells): 9 of 9 within +-0.005 of the central workbook curve: PASS\n- Applied conversions (found by formula, 37 cells): 37 of 37 USD figures equal NZD x the documented rate within +-0.005: PASS\nOverall numeric result: PASS"
+  }
+ }
+}

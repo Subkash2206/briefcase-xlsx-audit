@@ -11,11 +11,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TRUTH = json.loads((ROOT / "results" / "code_check.json").read_text(encoding="utf-8"))
-for _extra in ("code_check_glm.json", "code_check_swap.json"):
+for _extra in ("code_check_glm.json", "code_check_swap.json", "code_check_hybrid.json",
+               "code_check_round3.json", "code_check_round4.json"):
     _p = ROOT / "results" / _extra
     if _p.exists():
-        TRUTH.update(json.loads(_p.read_text(encoding="utf-8")))
+        for _k, _v in json.loads(_p.read_text(encoding="utf-8")).items():
+            TRUTH.setdefault(_k, {}).update(_v)
 KEY = {"W1-T2-C-02": "C-02_numeric_pass", "W1-T2-A-03": "A-03_numeric_pass"}
+# Arm 3a (variant hybrid_split): the LLM only judges the qualitative criteria, and the final
+# verdict is the code check AND the LLM, so it is scored on that combined verdict. The code
+# result comes from results/hybrid_checks.json (the mapped checks, which arm 3a used).
+_HC = ROOT / "results" / "hybrid_checks.json"
+CODE = json.loads(_HC.read_text(encoding="utf-8")) if _HC.exists() else {}
 
 
 def truth(view, check):
@@ -23,7 +30,12 @@ def truth(view, check):
     if cond.startswith("c02_") and cond not in TRUTH:
         cond = cond  # names already match c02_work keys
     t = TRUTH.get(cond)
-    return None if t is None else t[KEY[check]]
+    if t is None:
+        return None
+    # "<check>_correct" overrides the numeric result where the correct verdict is not
+    # numeric (the qualitative conditions); otherwise the numeric result is the verdict.
+    short = check.replace("W1-T2-", "")
+    return t.get(f"{short}_correct", t.get(KEY[check]))
 
 
 def main():
@@ -38,8 +50,11 @@ def main():
             if t is None:
                 continue
             setup = f"{r.get('judge', '?')} / {r.get('variant', 'base')}"
+            verdict = r["passed"]
+            if r.get("variant") == "hybrid_split":
+                verdict = verdict and CODE[f"{r['model']}__{r['view']}"][r["check_id"]]["passed"]
             c = cells[(setup, r["check_id"], r["view"])]
-            c[0] += int(r["passed"] == t)
+            c[0] += int(verdict == t)
             c[1] += 1
     out = ["# Judge verdicts scored against the code check", "",
            "| Judge / prompt | Check | Condition | Correct verdict | Runs correct |", "|---|---|---|---|---|"]

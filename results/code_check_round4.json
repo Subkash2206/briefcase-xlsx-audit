@@ -1,0 +1,22 @@
+{
+ "fable_gapbasis_present": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "fable_gapbasis_raw": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "glm_gapbasis_present": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "glm_gapbasis_absent": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ }
+}

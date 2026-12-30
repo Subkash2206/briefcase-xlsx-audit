@@ -30,6 +30,14 @@ EXTRA_INSTRUCTION = os.environ.get("EXTRA_INSTRUCTION", "")
 if os.environ.get("EXTRA_INSTRUCTION_FILE"):
     EXTRA_INSTRUCTION = Path(os.environ["EXTRA_INSTRUCTION_FILE"]).read_text(encoding="utf-8").strip()
 VARIANT = os.environ.get("VARIANT", "base")
+# DRY_RUN=1 builds every prompt (views, rubric, evidence, extra instruction) and counts the
+# calls it would make, without calling the API or writing results.
+DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
+# Hybrid evaluation. CHECKS_FILE swaps in another rubric file (e.g. the qualitative-only
+# one used in arm 3a). EVIDENCE_FILE appends the programmatic check report for each
+# (workbook, view, check) from results/hybrid_checks.json to the submission (arm 3b).
+CHECKS_FILE = os.environ.get("CHECKS_FILE", "data/checks.jsonl")
+EVIDENCE_FILE = os.environ.get("EVIDENCE_FILE", "")
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -42,7 +50,9 @@ FORMAT_NOTE = (
 
 # Any OpenAI-compatible endpoint works (DeepSeek, OpenRouter). JUDGE_API_KEY wins
 # over DEEPSEEK_API_KEY so old commands keep working.
-API_KEY = os.environ.get("JUDGE_API_KEY") or os.environ["DEEPSEEK_API_KEY"]
+API_KEY = os.environ.get("JUDGE_API_KEY") or os.environ.get("DEEPSEEK_API_KEY") or ("dry-run" if DRY_RUN else None)
+if API_KEY is None:
+    raise SystemExit("Set JUDGE_API_KEY first")
 # "0" by default as before; set JUDGE_TEMPERATURE=none to leave it out, for
 # models that only accept their default temperature.
 TEMPERATURE = os.environ.get("JUDGE_TEMPERATURE", "0")
@@ -67,7 +77,7 @@ def parse_verdict(text: str) -> dict:
 
 
 def load_checks() -> list[dict]:
-    rows = [json.loads(line) for line in open(DATA / "checks.jsonl", encoding="utf-8")]
+    rows = [json.loads(line) for line in open(ROOT / CHECKS_FILE, encoding="utf-8")]
     rows = [r for r in rows if r["task_id"] == "w1_t2" and r["scoring_type"] == "binary"]
     if ONLY_CHECKS:
         rows = [r for r in rows if r["check_id"] in ONLY_CHECKS]
@@ -97,7 +107,9 @@ def main() -> None:
     models = sorted(p.name for p in (DATA / "submissions").iterdir() if p.is_dir())
     if ONLY_MODELS:
         models = [m for m in models if m in ONLY_MODELS]
+    evidence = json.loads((ROOT / EVIDENCE_FILE).read_text(encoding="utf-8")) if EVIDENCE_FILE else None
     done = done_keys()
+    dry = []
     total = len(models) * len(checks) * len(VIEWS) * REPEATS
     print(f"{len(models)} models x {len(checks)} checks x {len(VIEWS)} views x {REPEATS} reps = {total} calls")
 
@@ -116,6 +128,15 @@ def main() -> None:
                         score_0_criteria=chk["score_0_criteria"],
                     ).replace("<<<SUBMISSION CONTENT MESSAGES>>>",
                               "File: market_model.xlsx\n\n" + content)
+                    if evidence:
+                        # Outside the submission block, so it reads as grader-side evidence
+                        # and not as something the submitter wrote.
+                        user += ("\n\n<programmatic_checks>\n"
+                                 + evidence[f"{model}__{view}"][chk["check_id"]]["evidence"]
+                                 + "\n</programmatic_checks>")
+                    if DRY_RUN:
+                        dry.append((model, view, chk["check_id"], len(system), len(user)))
+                        continue
                     t0 = time.time()
                     rec = {"model": model, "check_id": chk["check_id"], "view": view,
                            "rep": rep, "judge": MODEL, "variant": VARIANT,
@@ -163,6 +184,9 @@ def main() -> None:
                     print(f"rep{rep} {model:24s} {view:6s} {chk['check_id']}: "
                           f"{rec.get('passed')} ({rec['seconds']}s)", flush=True)
                     time.sleep(1)
+    if DRY_RUN:
+        print(f"DRY RUN {VARIANT}: {len(dry)} calls would be made; "
+              f"extra instruction {'on' if EXTRA_INSTRUCTION else 'off'}; evidence {'on' if evidence else 'off'}")
 
 
 if __name__ == "__main__":

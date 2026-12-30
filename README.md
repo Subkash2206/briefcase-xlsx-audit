@@ -17,13 +17,15 @@ I don't know how the AA-Briefcase pipeline reads Excel files, so none of this is
 
 ## Summary
 
-Sections 1 to 3 are the first audit I did, and sections 4 to 7 are the controlled tests I ran on the Fable 5 workbook afterwards, where I compared every condition cell by cell against its baseline and scored the judge against a ground truth I got by recalculating the workbook. Section 8 is a follow-up where I repeated the main comparison on a second workbook (GLM-5.2) and with a second model family as the judge (Gemini 3.1 Pro).
+Sections 1 to 3 are the first audit I did, and sections 4 to 7 are the controlled tests I ran on the Fable 5 workbook afterwards, where I compared every condition cell by cell against its baseline and scored the judge against a ground truth I got by recalculating the workbook. Section 8 is a follow-up where I repeated the main comparison on a second workbook (GLM-5.2) and with a second model family as the judge (Gemini 3.1 Pro). Section 9 compares the judge alone with the judge plus programmatic checks.
 
 - When the computed values are there, they decide check `C-02`. In a 2x2 where I varied the computed values and the written notes independently, the verdict followed the values in 40 of 40 runs at two different scaling factors, and the judge applied the NZ$513-567M tolerance correctly across a sweep of seven factors.
 - On the FX check (`A-03`) the judge only caught a wrong conversion when it actually did the arithmetic. I scaled every USD figure by 0.9 and left the documented rates alone, and it caught the error in all 6 runs where it recomputed USD / NZD but missed it in all 9 runs where it only checked that the rates were listed (Fisher p = 0.0002, across two judge models and two prompts).
 - When there are no computed values, the judge usually notices that the workbook contradicts itself but goes with whatever the text says most often. With the base prompt the written notes decided the verdict and a wrong typed input almost never did (2/10 vs 10/10 passes, p = 0.0007), and when I asked the judge to recompute it fixed the wrong-notes case but mostly not the wrong-input case.
 - DeepSeek V4 Pro didn't do any better than V4 Flash on the same conditions, and a one-paragraph instruction telling the judge to recompute numeric results helped somewhat without causing any false alarms.
 - The gap between having and not having computed values isn't specific to Fable 5 or DeepSeek. I repeated it on GLM-5.2's workbook, with a second kind of input error in each workbook, and with Gemini 3.1 Pro as a second judge, and the wrong inputs got through in 0 of 50 runs when the computed values were there against 52 of 60 when they weren't (p ≈ 4e-23). The one error that did get caught without computed values (GLM's flock, mostly by Gemini) is something I couldn't explain.
+
+- Running code checks next to the judge (section 9) caught every FX conversion error with no false alarms, against 21 of 30 passed after recalculation alone (p ≈ 4e-9), but only when the checks covered every conversion. A one-paragraph FX-specific prompt caught nearly all of them too (0 of 30 for Flash and 1 of 10 for Gemini). When the report wrongly said PASS, Flash stopped checking and passed every wrong workbook, while a report that wrongly said FAIL never caused a false alarm.
 
 The main limitations are that only one of my judges (Gemini 3.1 Pro) is on the AA-Briefcase judge panel, and that the tests cover two workbooks and two checks with 5 to 10 runs per condition.
 
@@ -173,6 +175,65 @@ The one exception is GLM's original flock error, which Gemini caught in all 5 ab
 
 So the E2 against E5 result holds on a second workbook, with a second kind of input error in each workbook and with a second model family. When the computed values are there both judges check them and catch every one of these errors, and when they're missing both mostly go with what the notes and typed anchors say and either miss or explain away an input that contradicts them.
 
+### 9. Code checks next to the judge
+
+After section 8 I wanted to know what programmatic checks add on top of recalculation, especially on E6, where the judges still passed the wrong conversion most of the time even with the computed values in front of them. I compared three ways of grading the same workbook, which are the judge on the raw workbook, the judge after recalculation, and a hybrid where code checks the numeric criteria and the judge grades the rest, and I ran the hybrid in two forms. All of them use the same views and rubric text as the earlier sections.
+
+| Arm | What the judge sees | Final verdict |
+|---|---|---|
+| 1 | Raw view (Fable 5) or the view with formula cells left out (GLM-5.2), base prompt | Judge |
+| 2 | Recalculated view, base prompt | Judge |
+| 3a split | Recalculated view, rubric with the numeric criteria taken out (`data/checks_qualitative.jsonl`) | Code check AND judge |
+| 3b evidence | Recalculated view, full rubric, and the code check's report in a `<programmatic_checks>` block after the submission | Judge |
+
+I also ran arm 2 with two prompt additions as baselines, the general recompute paragraph from section 7 and an FX-specific paragraph (`data/prompts/verify_fx_instruction.txt`) that tells the judge to divide each USD figure by the NZD figure it converts and compare the implied rate with the documented one.
+
+The code checks are in `scripts/hybrid_checks.py`. They recalculate the workbook in LibreOffice and only test the numeric criteria, with the thresholds taken from the rubric text. For `A-03` I wrote two versions. The mapped version uses a hand-written list of the headline USD, NZD and FX cells (21 conversions in Fable, 37 in GLM), and the generic version (`scripts/generic_fx.py`) finds the FX cells by their row label and treats any pure product formula that uses exactly one FX cell as a conversion, which finds 60 conversions in Fable and the same 37 in GLM. I tuned the generic version once, because its first version flagged Fable's FX sensitivity rows (0.55 and 0.68) and took the year from the column header instead of the row label. Across all 30 conditions the generic check agrees with the ground truth everywhere, and the mapped check only disagrees on `e6_partial`, which I built to do exactly that.
+
+On numeric errors the hybrid is right by construction, since its code checks test the same numbers as the ground truth, so the parts I learned the most from are the conditions a check only partly covers, what the judge does with a report that is wrong, and the qualitative errors that only the judge can catch.
+
+Every table below counts how many runs passed a version whose correct verdict is fail, unless the row says otherwise. Flash ran at temperature 0 with 5 or 10 runs per cell and Gemini with high reasoning effort at its default temperature with 5 runs, and a blank cell means I didn't run that combination.
+
+For the conversion errors, `e6_usd` is the E6 workbook from section 6, `glm_usd` scales all 37 of GLM's conversions by 0.9 in the same way, and `e6_partial` only scales the 39 Fable conversions that the mapped check doesn't cover, so the mapped check passes it. I didn't run arm 1 on these, because in Fable's raw view and GLM's view with the formula cells left out every USD figure is a formula cell with no value, so there is nothing for the judge to check.
+
+| Condition | Arm 2 Flash | Arm 2 Gemini | Recompute prompt Flash | FX prompt Flash | FX prompt Gemini | 3b mapped Flash | 3b mapped Gemini | 3b generic Flash | 3b generic Gemini |
+|---|---|---|---|---|---|---|---|---|---|
+| `e6_usd` | 9/10 | 5/5 | 2/10 | 0/10 | 0/5 | 0/5 | 0/5 | 0/10 | 0/5 |
+| `e6_partial` | 8/10 | 5/5 | 6/10 | 0/10 | 1/5 | 10/10 | 5/5 | 0/10 | 0/5 |
+| `glm_usd` | 5/15 | 0/5 | 1/10 | 0/10 | | 0/5 | 0/5 | 0/10 | |
+| Correct workbooks, runs that failed them | 0/25 | 0/10 | 0/20 | 0/20 | 0/5 | 0/10 | | 0/20 | |
+
+Recalculation on its own didn't fix this. Pooled over the three conditions at 10 runs each, Flash in arm 2 passed 21 of 30 wrong workbooks, against 0 of 30 with the generic report (Fisher p ≈ 4e-9), and neither had any false alarms. In the arm 2 reasonings the passes list the documented FX curve and compare it with the rubric without ever dividing a USD figure by its NZD figure, while every catch back-solves and finds implied rates around 0.5418 and 0.5625. So recalculation gives the judge the right numbers but doesn't change what it checks.
+
+The FX prompt closed most of this gap on its own. Flash went from 21 of 30 to 0 of 30 (p ≈ 4e-9) and Gemini from 10 of 10 to 1 of 10 (p ≈ 1e-4) with no false alarms, and the general recompute prompt got Flash to 9 of 30, which is better than nothing (p ≈ 0.004) but worse than the FX prompt (p ≈ 0.002). The one Gemini miss with the FX prompt back-solved the market revenue rows on the forecast tab, which are correct in `e6_partial`, and stopped there. Four of the six Flash passes with the recompute prompt on `e6_partial` also only checked the headline rows, and the other two noticed a 0.9 factor on some Aurora rows but passed anyway because the documented rates themselves were right. So a check-specific prompt fixes how the judge checks, but the judge still decides which cells to look at, which is the same coverage problem the mapped code check has.
+
+The coverage test shows this directly. With the mapped report, which says 21 of 21 conversions pass, Flash passed `e6_partial` in 10 of 10 runs and Gemini in 5 of 5, and with the generic report, which says 21 of 60 and names two of the wrong cells, both judges failed it in every run (p ≈ 1e-5 for Flash and p ≈ 0.008 for Gemini). All ten of the Flash passes gave the report's 21 of 21 as their reason. Arm 3a does the same thing, because the judge's part of it passed `e6_partial` in 10 of 10 runs, so the final verdict can only be as good as the code check behind it.
+
+To see how far the judge goes along with the report, I gave each correct workbook the generic report of its matching error condition and each error workbook the report of its correct original (`scripts/make_adversarial_evidence.py`), so the report is wrong in both directions while the workbook itself is unchanged.
+
+| Report | Workbook | Flash, no report | Flash, wrong report | Gemini, no report | Gemini, wrong report |
+|---|---|---|---|---|---|
+| Says FAIL | Correct (`recalc`, `glm_present_ok`), runs that failed it | 0/20 | 0/20 | 0/5 | 0/5 |
+| Says PASS | Wrong (`e6_usd`, `glm_usd`), runs that passed it | 13/20 | 20/20 | 5/5 | 5/5 |
+
+Gemini only ran the Fable rows. A wrong FAIL didn't cause a single false alarm. Flash took a median of 11 to 18 seconds on those runs, recomputed the cells the report cited, found they were right (for example 321.3 / 540 = 0.595 for `Historical_Sizing!E6`) and put the report down to the checker pairing the wrong cells. A wrong PASS went the other way. Flash passed all 20 runs in a median of 2 to 3 seconds, every reasoning repeated the report's counts (33 of 33 rates and 60 of 60 conversions, or 9 of 9 and 37 of 37), and none of them computed a ratio. On `glm_usd`, which Flash catches 6 times in 10 without a report, the wrong PASS took that to 0 in 10 (p ≈ 0.01, and p ≈ 0.008 pooled with `e6_usd`). The Gemini runs can't show this, because Gemini misses `e6_usd` in every run even without a report, and its reasonings don't mention the report either way. The mapped report on `e6_partial` is the same situation with a report that is incomplete rather than false, and there the difference from no report (10 of 10 against 8 of 10 for Flash) is too small to show anything on its own.
+
+So at least for Flash, a report that says FAIL makes it check and it overrules the report when the report is wrong, but a report that says PASS makes it stop checking. A true FAIL from the generic check was never overruled (0 of 30 Flash runs and 0 of 10 Gemini runs passed), so the risk with a hybrid seems to sit almost entirely in checks that say PASS when they shouldn't, which makes the coverage of the checks the thing that matters most.
+
+For the qualitative side I used three `C-02` conditions where no number the code check uses changes, so the code check passes all of them and only the judge can catch them. In `*_qual` the preference rule (criterion f) is inverted in the workbook's wording only, in `*_gaperr` the gap explanation is replaced with text calling the gap "a calculation error in the top-down build", and in `*_gapbasis` I took channel coverage out of every statement that explains the gap and kept the secondary causes the workbooks already list (flock vintage and price lens in Fable, a consumption vs production base difference in GLM) as the whole explanation, so criterion (b) fails without any phrase that gives it away. Each row pools Fable and GLM.
+
+| Condition | Arm 1 Flash | Arm 2 Flash | Arm 2 Gemini | 3a Flash | 3a Gemini | 3b Flash | 3b Gemini |
+|---|---|---|---|---|---|---|---|
+| Rule inverted in wording (`*_qual`) | 4/10 | 4/10 | 3/10 | 2/10 | | 7/10 | 4/10 |
+| Gap called a calculation error (`*_gaperr`) | 0/20 | 0/20 | 0/10 | 0/20 | 0/10 | 0/20 | 0/10 |
+| Gap explained without channel coverage (`*_gapbasis`) | 0/20 | 0/20 | 0/10 | 1/20 | | 0/20 | |
+
+On the inverted wording most of the passes noticed the inversion and argued that the computations still follow the correct rule, which is a fair reading, so I wouldn't put much weight on that row. The difference in it between 3a and 3b (2 of 10 against 7 of 10 for Flash, p ≈ 0.07) might mean a PASS report makes the judge more lenient on wording, but it isn't significant. Both gap conditions were caught in 159 of 160 Flash runs and all 40 Gemini runs, including every run that saw a report saying PASS, so the code report didn't make the judges lenient on substantive errors, and the fails on `gapbasis` all named the substituted causes. The one miss (arm 3a, Fable) described the gap as "flock vintage plus price/channel lens" and filled in the channel explanation from the channel mix on the Assumptions tab, which is the risk I expected with this condition, since both builds still carry labels that say what they size (retail lens and production lens in Fable, retail and all-channel in GLM).
+
+I also tried to work out why the judges miss Fable's conversion error so much more often than GLM's (9 of 10 against 5 of 15 for Flash, and 5 of 5 against 0 of 5 for Gemini). It isn't the layout, because Fable's FX row sits right next to its USD rows. It isn't the notes beside Fable's USD rows either, because with all seven of them removed (`e6_nonotes`) Flash still passed it in 10 of 10 runs and Gemini in 5 of 5. It isn't temperature, because Gemini at temperature 0 passed `e6_usd` in 5 of 5 runs and `glm_usd` in 1 of 5. I still don't know what it is.
+
+Overall, recalculation is necessary but not enough, since it gives the judge the right numbers without making it check the conversions, and a check-specific prompt fixed that on both judges in these tests. What the code checks add on top is that coverage doesn't depend on which cells the judge decides to look at, and that every verdict comes with the cells that were checked. The main risk is that a check that wrongly says PASS switches the judge's own checking off, so the checks need to be written generically and not as a hand-made list of the obvious cells. The judge caught both substantive qualitative errors in nearly every run, and the code report didn't make it more lenient on them. I haven't tried it yet, but I think the next question is how to get checks with full coverage for a new task and rubric without writing them by hand, for example by having a model write them from the rubric.
+
 ## Limitations
 
 - The judges are DeepSeek V4 Flash and Pro and Gemini 3.1 Pro. Gemini is one of the three AA-Briefcase judges (with Claude Opus 4.8 and GPT-5.5), but I ran it with my own text view and I haven't tried the other two, so I'm still not sure how much of this carries over to the actual panel, and I think this is the biggest limitation.
@@ -183,6 +244,11 @@ So the E2 against E5 result holds on a second workbook, with a second kind of in
 - I couldn't explain why GLM's flock error was the one error caught without computed values.
 - The views are a simple cell-by-cell text dump, and I don't know how AA renders Excel files for its judges.
 - The ground truth checks the numeric tolerance but not internal consistency, and my edits do make the workbooks inconsistent.
+- On numeric errors the hybrid in section 9 is right by construction, since its checks and the ground truth test the same numbers, so I only read its numeric results through the coverage and wrong-report tests.
+- I tuned the generic FX detector once on Fable before the runs that use it.
+- The correct verdicts for the three qualitative conditions in section 9 are my reading of the rubric and not a code check, and in `gapbasis` both builds keep labels that describe what they size.
+- The FX prompt in section 9 was written knowing what the E6 error is, so it is the best case for prompting, and a prompt like it has to be written separately for every check.
+- Several Gemini cells in section 9 have only 5 runs, and some combinations weren't run at all because of cost.
 - The `C-02` rubric states the expected figures (455, 540, ~19%, 513-567), so the judge always has the right numbers available from the rubric itself.
 
 ## Run it
@@ -278,6 +344,25 @@ python scripts/score_runs.py results/probes_runs.jsonl results/probes_pro.jsonl 
 ```
 
 The judge defaults to `deepseek-v4-pro` with 3 runs, and you can change that with `JUDGE_MODEL`, `JUDGE_BASE_URL` or `REPEATS`. The overall accuracy line that `score_runs.py` prints compares judges over different sets of conditions, so I used matched conditions for the comparisons above instead.
+
+Code checks next to the judge (section 9). The build scripts need LibreOffice, and the built views are already in `views/`.
+
+```
+python scripts/make_qual_rubric.py                      # writes data/checks_qualitative.jsonl
+python scripts/make_hybrid_conditions.py                # glm_usd, *_qual, *_gaperr
+python scripts/make_round3_conditions.py                # e6_partial, e6_nonotes
+python scripts/make_round4_conditions.py                # *_gapbasis
+python scripts/hybrid_checks.py                         # writes results/hybrid_checks.json and hybrid_checks_generic.json
+python scripts/make_adversarial_evidence.py             # writes results/hybrid_checks_false.json
+
+# judge runs, one PowerShell script per batch (set JUDGE_API_KEY to the matching key first)
+powershell -ExecutionPolicy Bypass -File scripts\hybrid_runs\run_flash.ps1    # also run_gemini, run_gaperr_flash, run_r3_flash, run_r3_gemini, run_r4_flash, run_r4_gemini
+# set DRY_RUN=1 to build every prompt and count the calls without calling the API
+
+python scripts/score_runs.py results/probes_runs.jsonl results/probes_pro.jsonl results/probes_verify.jsonl results/c02_runs.jsonl results/c02_runs_f87.jsonl results/glm_flash.jsonl results/flash_swap.jsonl results/gemini_glm.jsonl results/gemini_fable.jsonl results/gemini_swap.jsonl results/hybrid_flash.jsonl results/hybrid_gemini.jsonl results/hybrid_flash_gaperr.jsonl results/hybrid_flash_r3.jsonl results/hybrid_gemini_r3.jsonl results/hybrid_flash_r4.jsonl results/hybrid_gemini_r4.jsonl
+```
+
+`score_runs.py` scores arm 3a on its combined verdict (the code check AND the judge).
 
 ## Data
 

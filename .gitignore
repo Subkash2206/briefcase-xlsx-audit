@@ -6,3 +6,7 @@ probe_work/
 code_check_work/
 glm_work/
 swap_work/
+hybrid_work/
+round3_work/
+round4_work/
+results/smoke_*.jsonl

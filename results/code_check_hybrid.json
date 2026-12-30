@@ -1,0 +1,50 @@
+{
+ "glm_present_ok": {
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": true
+ },
+ "glm_usd_present": {
+  "C-02_numeric_pass": true,
+  "A-03_numeric_pass": false
+ },
+ "fable_qual_present": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "fable_qual_raw": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "glm_qual_present": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "glm_qual_absent": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "fable_gaperr_present": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "fable_gaperr_raw": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "glm_gaperr_present": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ },
+ "glm_gaperr_absent": {
+  "C-02_numeric_pass": true,
+  "C-02_correct": false,
+  "A-03_numeric_pass": true
+ }
+}

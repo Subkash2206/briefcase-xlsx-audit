@@ -1,0 +1,1 @@
+For currency conversions, do not stop at checking that the documented FX rates match the required ones. Check that the rates were actually applied: for each USD figure, divide it by the NZD figure it converts and compare the implied rate with the documented rate for that fiscal year. Check the converted figures throughout the workbook, not only the headline rows.
